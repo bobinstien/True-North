@@ -492,7 +492,7 @@
         "description": "The Aero Precision M5 lower receiver is a commercial AR-10/DPMS pattern receiver milled from 7075-T6 aluminum. Widely known for its reliability and availability on the civilian market, it serves as a highly modular base for custom marksman builds."
       }
     },
-    "fleaPriceRoubles": 45000,
+    "fleaPriceRoubles": 46200,
     "handbookPriceRoubles": 42000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1132,7 +1132,7 @@
         "Description": "The Aero Precision M5 lower receiver is a commercial AR-10/DPMS pattern receiver milled from 7075-T6 aluminum. Widely known for its reliability and availability on the civilian market, it serves as a highly modular base for custom marksman builds. This one has been sprayed tan camo"
       }
     },
-    "fleaPriceRoubles": 45000,
+    "fleaPriceRoubles": 46200,
     "handbookPriceRoubles": 42000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -2417,8 +2417,8 @@
         "Description": "A 20-round polymer magazine from Magpul for 7.62 NATO platforms. This one has been custom sprayed with a tan camouflage pattern."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 5040,
+    "handbookPriceRoubles": 4000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -2464,8 +2464,8 @@
         "Description": "A fiberglass rubber-overmolded anti-slip pistol grip for AR systems, manufactured by Hogue. Sprayed tan camouflage version."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3920,
+    "handbookPriceRoubles": 3200,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -2507,8 +2507,8 @@
         "Description": "The BREACH charging handle is a rugged, ambidextrous upgrade for AR-10 rifles. Features enlarged levers for fast manipulation."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 10080,
+    "handbookPriceRoubles": 8570,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -2553,8 +2553,8 @@
         "Description": "The BREACH charging handle is a rugged, ambidextrous upgrade for AR-10 rifles. Features enlarged levers for fast manipulation. This one has been custom sprayed with a tan camouflage pattern."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 10080,
+    "handbookPriceRoubles": 8570,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -2604,8 +2604,8 @@
         "Description": "The MOE SL-S provides the same advantages of our MOE SL® but adds two waterproof storage compartments for extra batteries, small parts, or gear. The storage tubes are located to help enhance cheek weld while maintaining its slim profile, maneuverability and fast handling. You’ll get fast adjustments to LOP in a stock that’s optimized to work efficiently with modern gear and slings."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 12320,
+    "handbookPriceRoubles": 10470,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,

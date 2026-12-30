@@ -16,7 +16,8 @@
           "FireMode": {
             "FireMode": "single"
           },
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -33,7 +34,7 @@
       },
       {
         "_id": "6946ec4b65069e49280d96f2",
-        "_tpl": "59d64fc686f774171b243fe2",
+        "_tpl": "5f633f791b231926f2329f13",
         "parentId": "6959a7169b6dadf5c8e933e6",
         "slotId": "mod_muzzle"
       },
@@ -95,6 +96,7 @@
             "FireMode": "single"
           },
           "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0,
           "Foldable": {
             "Folded": false
           }
@@ -218,6 +220,7 @@
             "FireMode": "single"
           },
           "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0,
           "Foldable": {
             "Folded": false
           }
@@ -312,7 +315,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -323,7 +327,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -334,7 +339,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -345,7 +351,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -356,7 +363,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -367,7 +375,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -378,7 +387,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -389,7 +399,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -400,7 +411,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -411,7 +423,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -422,7 +435,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -433,7 +447,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -444,8 +459,45 @@
         "upd": {
           "StackObjectsCount": 1,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 0
+          "BuyRestrictionMax": 3,
+          "BuyRestrictionCurrent": 0
         }
+      },
+      {
+        "_id": "c1d0eca4c250f524973b4956",
+        "_tpl": "697238de1644c6baa9c3932a",
+        "parentId": "0168ac9247024d6bcaf1a331",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "bc8577a4164fde8feff63e98",
+        "_tpl": "6920f942d3ac2f0d40e5acda",
+        "parentId": "0168ac9247024d6bcaf1a331",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "0307b9fbe5fbe85ce84b4811",
+        "_tpl": "69723adba548ea7d12c39330",
+        "parentId": "bc8577a4164fde8feff63e98",
+        "slotId": "mod_mount_001"
+      },
+      {
+        "_id": "840e373badc0efcd17b85b8b",
+        "_tpl": "6920fc2ed6d85697b6c81987",
+        "parentId": "0307b9fbe5fbe85ce84b4811",
+        "slotId": "mod_rear_sight"
+      },
+      {
+        "_id": "02e41534f3937098629bd8e0",
+        "_tpl": "6920fc9bde9ac414d66cb930",
+        "parentId": "0168ac9247024d6bcaf1a331",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "17605bdd979d9245f674a99f",
+        "_tpl": "59d6272486f77466146386ff",
+        "parentId": "0168ac9247024d6bcaf1a331",
+        "slotId": "mod_magazine"
       }
     ],
     "barter_scheme": {
@@ -460,7 +512,7 @@
       "693b0bac9ced2ab5fcda5985": [
         [
           {
-            "count": 65000,
+            "count": 95000,
             "_tpl": "5449016a4bdc2d6f028b456f"
           }
         ]
@@ -468,8 +520,12 @@
       "693b0bac9ced2ab5fcda5995": [
         [
           {
-            "count": 1,
-            "_tpl": "59faff1d86f7746c51718c9c"
+            "count": 2,
+            "_tpl": "5c12613b86f7743bbe2c3f76"
+          },
+          {
+            "count": 2,
+            "_tpl": "5734758f24597738025ee253"
           }
         ]
       ],
@@ -540,7 +596,7 @@
       "0168ac9247024d6bcaf1a331": [
         [
           {
-            "count": 68500,
+            "count": 79000,
             "_tpl": "5449016a4bdc2d6f028b456f"
           }
         ]
@@ -581,7 +637,7 @@
     "loyal_level_items": {
       "693b0bac9ced2ab5fcda5985": 1,
       "693b0bac9ced2ab5fcda5995": 1,
-      "6959a7169b6dadf5c8e933e6": 2,
+      "6959a7169b6dadf5c8e933e6": 3,
       "1d9304dca60e0117f72593b8": 3,
       "b7dabbe04e1562e3b1998876": 3,
       "ddb88f1f8b5dacf414495aba": 3,

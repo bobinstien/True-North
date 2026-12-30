@@ -7,6 +7,7 @@
             "slotId": "hideout",
             "upd": {
                 "BuyRestrictionMax": 5,
+                "BuyRestrictionCurrent": 0,
                 "StackObjectsCount": 1,
                 "UnlimitedCount": true
             }
@@ -30,6 +31,7 @@
             "slotId": "hideout",
             "upd": {
                 "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0,
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false
             }
@@ -184,7 +186,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -274,7 +277,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -371,6 +375,7 @@
                     "FireMode": "single"
                 },
                 "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0,
                 "Foldable": {
                     "Folded": false
                 }
@@ -428,7 +433,8 @@
                 },
                 "UnlimitedCount": true,
                 "StackObjectsCount": 999999,
-                "BuyRestrictionMax": 2
+                "BuyRestrictionMax": 2,
+                "BuyRestrictionCurrent": 0
             },
             "parentId": "hideout",
             "slotId": "hideout"
@@ -460,7 +466,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -508,7 +515,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -574,7 +582,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -688,7 +697,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -754,7 +764,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -827,6 +838,7 @@
                     "FireMode": "single"
                 },
                 "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0,
                 "Foldable": {
                     "Folded": false
                 }
@@ -919,7 +931,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -996,7 +1009,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1007,7 +1021,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1018,7 +1033,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1059,7 +1075,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1070,7 +1087,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1081,7 +1099,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1092,7 +1111,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1103,7 +1123,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1114,7 +1135,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1125,7 +1147,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1136,7 +1159,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1147,7 +1171,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1158,7 +1183,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1169,7 +1195,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1180,7 +1207,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1191,7 +1219,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1202,7 +1231,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1213,7 +1243,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1224,7 +1255,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1235,7 +1267,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1246,7 +1279,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1257,7 +1291,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1268,7 +1303,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1279,7 +1315,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1290,7 +1327,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1301,7 +1339,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1312,7 +1351,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1323,7 +1363,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1334,7 +1375,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1345,7 +1387,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1356,7 +1399,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1367,7 +1411,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1378,7 +1423,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1389,7 +1435,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1400,7 +1447,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1411,7 +1459,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1422,7 +1471,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1433,7 +1483,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1444,7 +1495,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1455,7 +1507,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1466,7 +1519,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1477,7 +1531,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1488,7 +1543,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1499,7 +1555,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1510,7 +1567,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1521,7 +1579,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1532,7 +1591,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1543,7 +1603,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1554,7 +1615,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1565,7 +1627,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1576,7 +1639,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1587,7 +1651,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1598,7 +1663,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1609,7 +1675,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1620,7 +1687,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1631,7 +1699,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1642,7 +1711,8 @@
             "upd": {
                 "StackObjectsCount": 99,
                 "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1653,7 +1723,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1664,7 +1735,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1675,7 +1747,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1698,7 +1771,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1721,7 +1795,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1732,7 +1807,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1743,7 +1819,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1754,7 +1831,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -1818,149 +1896,6 @@
             }
         },
         {
-            "_id": "3e6f7014db52ce37c674490b",
-            "_tpl": "6930d355328696040a6d3d16",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 999999,
-                "BuyRestrictionMax": 5,
-                "BuyRestrictionCurrent": 0
-            }
-        },
-        {
-            "_id": "04aa25619013e99df93415a0",
-            "_tpl": "69e90fbb0655531529ff1891",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "StackObjectsCount": 1,
-                "UnlimitedCount": false,
-                "Repairable": {
-                    "Durability": 100,
-                    "MaxDurability": 100
-                },
-                "FireMode": {
-                    "FireMode": "single"
-                },
-                "BuyRestrictionMax": 1
-            }
-        },
-        {
-            "_id": "f5c4e80a34fba589f179bd72",
-            "_tpl": "55802f5d4bdc2dac148b458f",
-            "parentId": "04aa25619013e99df93415a0",
-            "slotId": "mod_pistol_grip"
-        },
-        {
-            "_id": "e936b626a8b21adc4a47e7f9",
-            "_tpl": "69e90ce8cbaf23280dff188f",
-            "parentId": "04aa25619013e99df93415a0",
-            "slotId": "mod_magazine"
-        },
-        {
-            "_id": "7e91fd33fbc6c36bac4b80a6",
-            "_tpl": "55d355e64bdc2d962f8b4569",
-            "parentId": "04aa25619013e99df93415a0",
-            "slotId": "mod_reciever"
-        },
-        {
-            "_id": "6cd702ca2868b3fb6fd4f769",
-            "_tpl": "69e9185e551374ea6fff189a",
-            "parentId": "7e91fd33fbc6c36bac4b80a6",
-            "slotId": "mod_barrel"
-        },
-        {
-            "_id": "e5a623051c3124ffd8b1d86f",
-            "_tpl": "544a38634bdc2d58388b4568",
-            "parentId": "6cd702ca2868b3fb6fd4f769",
-            "slotId": "mod_muzzle"
-        },
-        {
-            "_id": "08c26ddbd9442c6fc735c9b3",
-            "_tpl": "5ae30e795acfc408fb139a0b",
-            "parentId": "6cd702ca2868b3fb6fd4f769",
-            "slotId": "mod_gas_block"
-        },
-        {
-            "_id": "d1c7fc8206a89b51eda075ee",
-            "_tpl": "5c78f2792e221600106f4683",
-            "parentId": "7e91fd33fbc6c36bac4b80a6",
-            "slotId": "mod_handguard"
-        },
-        {
-            "_id": "3fc4f0e7f7cad77c90135b99",
-            "_tpl": "5bc09a18d4351e003562b68e",
-            "parentId": "7e91fd33fbc6c36bac4b80a6",
-            "slotId": "mod_sight_rear"
-        },
-        {
-            "_id": "d56198164dbdff4d735a7e13",
-            "_tpl": "570fd721d2720bc5458b4596",
-            "parentId": "7e91fd33fbc6c36bac4b80a6",
-            "slotId": "mod_scope"
-        },
-        {
-            "_id": "4bbe30222ac41b7fcd2910fb",
-            "_tpl": "5649be884bdc2d79388b4577",
-            "parentId": "04aa25619013e99df93415a0",
-            "slotId": "mod_stock"
-        },
-        {
-            "_id": "de08fc0a8492d11b9974c36a",
-            "_tpl": "56eabf3bd2720b75698b4569",
-            "parentId": "4bbe30222ac41b7fcd2910fb",
-            "slotId": "mod_stock_000"
-        },
-        {
-            "_id": "d6cc94546007121c1b93e596",
-            "_tpl": "55d44fd14bdc2d962f8b456e",
-            "parentId": "04aa25619013e99df93415a0",
-            "slotId": "mod_charge"
-        },
-        {
-            "_id": "d7fd444a8b161bdaad629166",
-            "_tpl": "6a07ad0150cdb50acfa07e25",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "StackObjectsCount": 99,
-                "UnlimitedCount": true,
-                "BuyRestrictionMax": 1
-            }
-        },
-        {
-            "_id": "75f0760a050c0b5bb678e7a9",
-            "_tpl": "6a087ba45d26d7b855a07e31",
-            "parentId": "d7fd444a8b161bdaad629166",
-            "slotId": "mod_barrel"
-        },
-        {
-            "_id": "99d9e0990db7fc1e42f8ef4f",
-            "_tpl": "6a087bc7d8359edb8ca07e33",
-            "parentId": "d7fd444a8b161bdaad629166",
-            "slotId": "mod_reciever"
-        },
-        {
-            "_id": "4cbcc606aa7e336d4847f372",
-            "_tpl": "6a087c22b46605c794a07e39",
-            "parentId": "99d9e0990db7fc1e42f8ef4f",
-            "slotId": "mod_sight_rear_000"
-        },
-        {
-            "_id": "1730829caf8f67dbfe0cefea",
-            "_tpl": "6a087c071b11a253cfa07e37",
-            "parentId": "99d9e0990db7fc1e42f8ef4f",
-            "slotId": "mod_scope"
-        },
-        {
-            "_id": "2753849f0d50bdeaf816efa5",
-            "_tpl": "6a07ad4c8baf651678a07e2b",
-            "parentId": "d7fd444a8b161bdaad629166",
-            "slotId": "mod_magazine"
-        },
-        {
             "_id": "1d61d132593b3afc620e70d4",
             "_tpl": "6998e60c71292bd226f7a06b",
             "parentId": "hideout",
@@ -1968,80 +1903,8 @@
             "upd": {
                 "StackObjectsCount": 1,
                 "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
-            }
-        },
-        {
-            "_id": "8a6d813796d59f77f29d17e2",
-            "_tpl": "a11e00000000000000000000",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "StackObjectsCount": 1,
-                "UnlimitedCount": false,
-                "BuyRestrictionMax": 1
-            }
-        },
-        {
-            "_id": "cfab0f43067efd90ddc3fd47",
-            "_tpl": "657f8ec5f4c82973640b234c",
-            "parentId": "8a6d813796d59f77f29d17e2",
-            "slotId": "Helmet_top"
-        },
-        {
-            "_id": "e11329de3291f106c994efb5",
-            "_tpl": "657f8f10f4c82973640b2350",
-            "parentId": "8a6d813796d59f77f29d17e2",
-            "slotId": "Helmet_back"
-        },
-        {
-            "_id": "97b63c4c15c60a2e6091cb1b",
-            "_tpl": "69f3e188ceadbcbed5e34f77",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 99
-            }
-        },
-        {
-            "_id": "d4c0aae4cf2df56550ba8aed",
-            "_tpl": "69f3e17e6111bf6ae2e34f75",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 99
-            }
-        },
-        {
-            "_id": "bc7748d74f9dfe116fe5c024",
-            "_tpl": "69f4affac52af4c196e34f7b",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 99
-            }
-        },
-        {
-            "_id": "04f26a574b40d8ab27ef41d2",
-            "_tpl": "69f3e19a4864616557e34f79",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 99
-            }
-        },
-        {
-            "_id": "8d78b843a0ad516b08eefe73",
-            "_tpl": "69f3de69ac93bcc7b9e34f71",
-            "parentId": "hideout",
-            "slotId": "hideout",
-            "upd": {
-                "UnlimitedCount": true,
-                "StackObjectsCount": 99
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -2059,7 +1922,8 @@
                 "FireMode": {
                     "FireMode": "single"
                 },
-                "BuyRestrictionMax": 1
+                "BuyRestrictionMax": 1,
+                "BuyRestrictionCurrent": 0
             }
         },
         {
@@ -2109,13 +1973,73 @@
             "_tpl": "634f05ca517ccc8a960fc748",
             "parentId": "39be6a89258d465312cb4dea",
             "slotId": "mod_reciever"
+        },
+        {
+            "_id": "56a328e77e7c402d2d59d05d",
+            "_tpl": "69584fdca0ffe7c97b21a203",
+            "parentId": "ce45f4a5c520c50f9b66d5f5",
+            "slotId": "mod_barrel"
+        },
+        {
+            "_id": "3344fd711f9bf95cfa961cea",
+            "_tpl": "695845555bfd8faa2421a1f3",
+            "parentId": "56a328e77e7c402d2d59d05d",
+            "slotId": "mod_muzzle"
+        },
+        {
+            "_id": "8db5ca39e7195b74d572d938",
+            "_tpl": "695843696bfb3ee57c21a1ec",
+            "parentId": "56a328e77e7c402d2d59d05d",
+            "slotId": "mod_handguard"
+        },
+        {
+            "_id": "741414518f642d1555821df9",
+            "_tpl": "6958422e405f99550021a1ea",
+            "parentId": "ce45f4a5c520c50f9b66d5f5",
+            "slotId": "mod_stock"
+        },
+        {
+            "_id": "92504fc9fec05d6e68140da9",
+            "_tpl": "695844d86dcde47c9021a1f1",
+            "parentId": "ce45f4a5c520c50f9b66d5f5",
+            "slotId": "mod_sight"
+        },
+        {
+            "_id": "2f54fb5f1485413ff42a94fc",
+            "_tpl": "695849c97bbef3c79621a200",
+            "parentId": "ce45f4a5c520c50f9b66d5f5",
+            "slotId": "mod_magazine"
+        },
+        {
+            "_id": "e86d45041cf6f6a71fb39f53",
+            "_tpl": "6a10b66c1ad901f6b852f55a",
+            "parentId": "58a77d451fbdea040e60e21c",
+            "slotId": "mod_barrel"
+        },
+        {
+            "_id": "0a52b6fe18e6d7371c6a1c59",
+            "_tpl": "6a10b6fac0c2827bb252f55e",
+            "parentId": "58a77d451fbdea040e60e21c",
+            "slotId": "mod_reciever"
+        },
+        {
+            "_id": "0edfd36c4b28657ce3eef8f3",
+            "_tpl": "6a10b867bc3d46c41552f566",
+            "parentId": "0a52b6fe18e6d7371c6a1c59",
+            "slotId": "mod_rear_sight"
+        },
+        {
+            "_id": "e9fe1d5beb29a3a4ebba4264",
+            "_tpl": "6a10b78858b039730552f561",
+            "parentId": "58a77d451fbdea040e60e21c",
+            "slotId": "mod_magazine"
         }
     ],
     "barter_scheme": {
         "6aa9a2e1567d2bc229920e1a": [
             [
                 {
-                    "count": 250,
+                    "count": 385,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2163,8 +2087,8 @@
         "693b33e9bb6046f96c3ab7e0": [
             [
                 {
-                    "count": 2,
-                    "_tpl": "5734758f24597738025ee253"
+                    "count": 1380,
+                    "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
         ],
@@ -2203,7 +2127,7 @@
         "6a3ebd52b7646595bcf50fa2": [
             [
                 {
-                    "count": 500,
+                    "count": 1660,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2211,7 +2135,7 @@
         "693b33e9bb6046f96c3ab7d3": [
             [
                 {
-                    "count": 42000,
+                    "count": 49500,
                     "_tpl": "5449016a4bdc2d6f028b456f"
                 }
             ]
@@ -2219,11 +2143,11 @@
         "6959a7169b6dadf5c8e933f0": [
             [
                 {
-                    "count": 2,
+                    "count": 5,
                     "_tpl": "56742c284bdc2d98058b456d"
                 },
                 {
-                    "count": 1,
+                    "count": 3,
                     "_tpl": "57347c1124597737fb1379e3"
                 }
             ]
@@ -2255,7 +2179,7 @@
         "6a3ebd52b7646595bcf50fa1": [
             [
                 {
-                    "count": 250,
+                    "count": 360,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2271,7 +2195,7 @@
         "6a3ebd52b7646595bcf50fb1": [
             [
                 {
-                    "count": 350,
+                    "count": 1070,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2295,7 +2219,7 @@
         "5849d188ac300251458ec33c": [
             [
                 {
-                    "count": 12000,
+                    "count": 24500,
                     "_tpl": "5449016a4bdc2d6f028b456f"
                 }
             ]
@@ -2327,7 +2251,7 @@
         "e5793525bc5984110567c13c": [
             [
                 {
-                    "count": 2,
+                    "count": 8,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2351,7 +2275,7 @@
         "ce45f4a5c520c50f9b66d5f5": [
             [
                 {
-                    "count": 178,
+                    "count": 830,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2359,7 +2283,7 @@
         "46dec18b9bd48ad151e77579": [
             [
                 {
-                    "count": 11,
+                    "count": 38,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2367,7 +2291,7 @@
         "8996b4d3b946d9983f5bfb57": [
             [
                 {
-                    "count": 11,
+                    "count": 23,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2375,7 +2299,7 @@
         "566111b9308b9806d6d4038a": [
             [
                 {
-                    "count": 27,
+                    "count": 75,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2383,7 +2307,7 @@
         "e8fcc01b4e5478bba36a5c39": [
             [
                 {
-                    "count": 53,
+                    "count": 115,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2391,7 +2315,7 @@
         "c73389150019236989e02240": [
             [
                 {
-                    "count": 5,
+                    "count": 12,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2399,7 +2323,7 @@
         "ecfdca47d1201f425504719e": [
             [
                 {
-                    "count": 5,
+                    "count": 12,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2407,7 +2331,7 @@
         "f8795a73dc377b52bd317e82": [
             [
                 {
-                    "count": 9,
+                    "count": 19,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2415,7 +2339,7 @@
         "8bea992ef51e79c66cd8864b": [
             [
                 {
-                    "count": 73,
+                    "count": 190,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2423,7 +2347,7 @@
         "66eec4438b162605729ad489": [
             [
                 {
-                    "count": 26,
+                    "count": 45,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2431,7 +2355,7 @@
         "18fcb89521b6d83d37b57d71": [
             [
                 {
-                    "count": 37,
+                    "count": 105,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2439,7 +2363,7 @@
         "868ed4ed77cf24c6226861e1": [
             [
                 {
-                    "count": 12,
+                    "count": 23,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2447,7 +2371,7 @@
         "2ff600d0b815a3cd8f4f28cc": [
             [
                 {
-                    "count": 6,
+                    "count": 8,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2543,7 +2467,7 @@
         "98d258748982231292f198ec": [
             [
                 {
-                    "count": 250,
+                    "count": 105,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2607,7 +2531,7 @@
         "58a77d451fbdea040e60e21c": [
             [
                 {
-                    "count": 32500,
+                    "count": 73500,
                     "_tpl": "5449016a4bdc2d6f028b456f"
                 }
             ]
@@ -2631,7 +2555,7 @@
         "e53e3217f1773521deed0216": [
             [
                 {
-                    "count": 12500,
+                    "count": 15500,
                     "_tpl": "5449016a4bdc2d6f028b456f"
                 }
             ]
@@ -2647,7 +2571,7 @@
         "d299725a8124d28562a2b1a3": [
             [
                 {
-                    "count": 20,
+                    "count": 70,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2687,7 +2611,7 @@
         "5315b074d3a3b18e612603f9": [
             [
                 {
-                    "count": 180,
+                    "count": 205,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2711,7 +2635,7 @@
         "1c1bc6babb0e80f096b5cb12": [
             [
                 {
-                    "count": 240,
+                    "count": 270,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2719,7 +2643,7 @@
         "33678625f49d6cac50e834f9": [
             [
                 {
-                    "count": 340,
+                    "count": 375,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2735,7 +2659,7 @@
         "7e0ab6ac947c75eff83437dc": [
             [
                 {
-                    "count": 250,
+                    "count": 105,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2743,7 +2667,7 @@
         "beb0d66a48e36e4a74f86e11": [
             [
                 {
-                    "count": 250,
+                    "count": 105,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2751,7 +2675,7 @@
         "403bf4da05f00b1d14a1b9b6": [
             [
                 {
-                    "count": 250,
+                    "count": 1425,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2759,7 +2683,7 @@
         "83cfe8101ea6e53f1198ed0e": [
             [
                 {
-                    "count": 250,
+                    "count": 1425,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2767,7 +2691,7 @@
         "8d79db2f55c14355f33fbb99": [
             [
                 {
-                    "count": 250,
+                    "count": 350,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2775,7 +2699,7 @@
         "d633858acc9ced7bd334186c": [
             [
                 {
-                    "count": 250,
+                    "count": 350,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2791,7 +2715,7 @@
         "1fbba521435f436167ad3711": [
             [
                 {
-                    "count": 250,
+                    "count": 350,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2799,7 +2723,7 @@
         "2c4cec14296b25ada3421cc6": [
             [
                 {
-                    "count": 250,
+                    "count": 350,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2847,31 +2771,7 @@
         "5e79fda3c53215ac61fbe051": [
             [
                 {
-                    "count": 350,
-                    "_tpl": "569668774bdc2da2298b4568"
-                }
-            ]
-        ],
-        "3e6f7014db52ce37c674490b": [
-            [
-                {
-                    "count": 4,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "04aa25619013e99df93415a0": [
-            [
-                {
                     "count": 32,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "d7fd444a8b161bdaad629166": [
-            [
-                {
-                    "count": 7,
                     "_tpl": "69a9e443e43d97b015eee87a"
                 }
             ]
@@ -2879,55 +2779,7 @@
         "1d61d132593b3afc620e70d4": [
             [
                 {
-                    "count": 32,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "8a6d813796d59f77f29d17e2": [
-            [
-                {
-                    "count": 32,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "97b63c4c15c60a2e6091cb1b": [
-            [
-                {
-                    "count": 10,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "d4c0aae4cf2df56550ba8aed": [
-            [
-                {
-                    "count": 17,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "bc7748d74f9dfe116fe5c024": [
-            [
-                {
-                    "count": 23,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "04f26a574b40d8ab27ef41d2": [
-            [
-                {
-                    "count": 30,
-                    "_tpl": "69a9e443e43d97b015eee87a"
-                }
-            ]
-        ],
-        "8d78b843a0ad516b08eefe73": [
-            [
-                {
-                    "count": 50,
+                    "count": 8,
                     "_tpl": "69a9e443e43d97b015eee87a"
                 }
             ]
@@ -2935,7 +2787,7 @@
         "39be6a89258d465312cb4dea": [
             [
                 {
-                    "count": 85,
+                    "count": 125,
                     "_tpl": "569668774bdc2da2298b4568"
                 }
             ]
@@ -2969,14 +2821,14 @@
         "e5793525bc5984110567c13c": 1,
         "43f3bec47a27db6222b05ef6": 1,
         "9963502f473371a55f113747": 2,
-        "ce45f4a5c520c50f9b66d5f5": 3,
-        "46dec18b9bd48ad151e77579": 3,
-        "8996b4d3b946d9983f5bfb57": 3,
-        "566111b9308b9806d6d4038a": 3,
-        "e8fcc01b4e5478bba36a5c39": 3,
-        "c73389150019236989e02240": 3,
-        "ecfdca47d1201f425504719e": 3,
-        "f8795a73dc377b52bd317e82": 3,
+        "ce45f4a5c520c50f9b66d5f5": 2,
+        "46dec18b9bd48ad151e77579": 2,
+        "8996b4d3b946d9983f5bfb57": 2,
+        "566111b9308b9806d6d4038a": 2,
+        "e8fcc01b4e5478bba36a5c39": 2,
+        "c73389150019236989e02240": 2,
+        "ecfdca47d1201f425504719e": 2,
+        "f8795a73dc377b52bd317e82": 2,
         "8bea992ef51e79c66cd8864b": 4,
         "66eec4438b162605729ad489": 3,
         "18fcb89521b6d83d37b57d71": 4,
@@ -3011,7 +2863,7 @@
         "d1f96453cdc0a6f30526c0c5": 3,
         "5c3b962a4199daac7a4552b9": 4,
         "e39680aa54eb94c8c39f898b": 4,
-        "5315b074d3a3b18e612603f9": 3,
+        "5315b074d3a3b18e612603f9": 2,
         "1409b8a1b2720231bbeb4591": 3,
         "1e8915f545fc6a4c3da61473": 4,
         "1c1bc6babb0e80f096b5cb12": 3,
@@ -3019,8 +2871,8 @@
         "c79284a14eecbe46d441c93d": 4,
         "7e0ab6ac947c75eff83437dc": 1,
         "beb0d66a48e36e4a74f86e11": 1,
-        "403bf4da05f00b1d14a1b9b6": 1,
-        "83cfe8101ea6e53f1198ed0e": 1,
+        "403bf4da05f00b1d14a1b9b6": 2,
+        "83cfe8101ea6e53f1198ed0e": 2,
         "8d79db2f55c14355f33fbb99": 1,
         "d633858acc9ced7bd334186c": 1,
         "1fbba521435f436167ad3711": 1,
@@ -3031,18 +2883,9 @@
         "c1ab17a3a361b84f0fadff5c": 2,
         "242dba1e0b000275152c08e6": 3,
         "5e79fda3c53215ac61fbe051": 4,
-        "3e6f7014db52ce37c674490b": 1,
-        "04aa25619013e99df93415a0": 1,
-        "d7fd444a8b161bdaad629166": 1,
         "1d61d132593b3afc620e70d4": 1,
-        "8a6d813796d59f77f29d17e2": 1,
-        "97b63c4c15c60a2e6091cb1b": 1,
-        "d4c0aae4cf2df56550ba8aed": 2,
-        "bc7748d74f9dfe116fe5c024": 2,
-        "04f26a574b40d8ab27ef41d2": 2,
-        "8d78b843a0ad516b08eefe73": 3,
         "6aa9a2e1567d2bc229920e1a": 2,
-        "6aa9cfa183f2a378e50af58a": 1,
+        "6aa9cfa183f2a378e50af58a": 3,
         "6abd52cae4f46bdd3228d297": 1,
         "39be6a89258d465312cb4dea": 1
     }

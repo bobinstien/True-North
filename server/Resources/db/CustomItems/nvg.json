@@ -32,7 +32,7 @@
         "description": "nvg"
       }
     },
-    "fleaPriceRoubles": 100000,
+    "fleaPriceRoubles": 137500,
     "handbookPriceRoubles": 110000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
@@ -50,7 +50,7 @@
 
     "hallOfFameSlots": [
     ],
-    "addtoTraders": true,
+    "addtoTraders": false,
     "traders": {
       "TRUDY": {
         "69e29dd9a4fde7e582ff1883": {
@@ -102,7 +102,7 @@
         "description": "nvg"
       }
     },
-    "fleaPriceRoubles": 200000,
+    "fleaPriceRoubles": 251200,
     "handbookPriceRoubles": 201000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
@@ -120,7 +120,7 @@
 
     "hallOfFameSlots": [
     ],
-    "addtoTraders": true,
+    "addtoTraders": false,
     "traders": {
       "TRUDY": {
         "69e3d59004efea109dff1886": {
@@ -171,7 +171,7 @@
         "description": "nvg"
       }
     },
-    "fleaPriceRoubles": 200000,
+    "fleaPriceRoubles": 263800,
     "handbookPriceRoubles": 211000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
@@ -189,7 +189,7 @@
 
     "hallOfFameSlots": [
     ],
-    "addtoTraders": true,
+    "addtoTraders": false,
     "traders": {
       "TRUDY": {
         "69e3d5a21bfa564599ff1888": {
@@ -259,8 +259,8 @@
         "description": "nvg"
       }
     },
-    "fleaPriceRoubles": 50000,
-    "handbookPriceRoubles": 41000,
+    "fleaPriceRoubles": 33017,
+    "handbookPriceRoubles": 28070,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

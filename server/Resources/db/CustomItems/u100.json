@@ -175,8 +175,8 @@
         "description": "The Ultimax 100 is a Singaporean 5.56mm light machine gun. Renowned for its 'Constant Recoil' operating system, the bolt carrier group never strikes the rear of the receiver, resulting in exceptionally low recoil and smooth operation."
       }
     },
-    "fleaPriceRoubles": 295000,
-    "handbookPriceRoubles": 297500,
+    "fleaPriceRoubles": 234000,
+    "handbookPriceRoubles": 180000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -395,7 +395,7 @@
     "addtoModSlots": false,
     "modSlot": [
     ],
-    "fleaPriceRoubles": 43790,
+    "fleaPriceRoubles": 46200,
     "handbookPriceRoubles": 42000,
     "addtoTraders": false,
     "addtoBots": false,
@@ -513,7 +513,7 @@
         "description": "u100stock"
       }
     },
-    "fleaPriceRoubles": 35000,
+    "fleaPriceRoubles": 44044,
     "handbookPriceRoubles": 35500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -585,8 +585,8 @@
         "description": "It work"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 15500,
+    "fleaPriceRoubles": 6776,
+    "handbookPriceRoubles": 5500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -684,8 +684,8 @@
         "description": "u100drummy"
       }
     },
-    "fleaPriceRoubles": 45000,
-    "handbookPriceRoubles": 32500,
+    "fleaPriceRoubles": 33880,
+    "handbookPriceRoubles": 28800,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -735,8 +735,8 @@
         "description": "u100rs"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 2710,
+    "handbookPriceRoubles": 2200,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -865,7 +865,7 @@
         "Description": "Someone, u100cut dis"
       }
     },
-    "fleaPriceRoubles": 45000,
+    "fleaPriceRoubles": 34557,
     "handbookPriceRoubles": 12500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -978,7 +978,7 @@
         "Description": "Someone, u100cut dis"
       }
     },
-    "fleaPriceRoubles": 40000,
+    "fleaPriceRoubles": 27104,
     "handbookPriceRoubles": 12500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1097,7 +1097,7 @@
         "Description": "Someone, no cut"
       }
     },
-    "fleaPriceRoubles": 36000,
+    "fleaPriceRoubles": 20328,
     "handbookPriceRoubles": 12500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1196,7 +1196,7 @@
         "Description": "Its not a STANAG. "
       }
     },
-    "fleaPriceRoubles": 7500,
+    "fleaPriceRoubles": 3388,
     "handbookPriceRoubles": 2500,
     "addtoBots": false,
     "addtoSpecialSlots": false,

@@ -357,8 +357,8 @@
         "description": "Fine (ish) German Engineering. It holds bullet"
       }
     },
-    "fleaPriceRoubles": 16000,
-    "handbookPriceRoubles": 13500,
+    "fleaPriceRoubles": 6500,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -463,8 +463,8 @@
         "description": "Sliiiiiide your way into excommunication"
       }
     },
-    "fleaPriceRoubles": 16000,
-    "handbookPriceRoubles": 14500,
+    "fleaPriceRoubles": 12196,
+    "handbookPriceRoubles": 10370,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -562,8 +562,8 @@
         "description": "22 rounds on tap. You're gonna need more than that."
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 22500,
+    "fleaPriceRoubles": 9100,
+    "handbookPriceRoubles": 7000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -761,8 +761,8 @@
         "description": "Standard barrel threaded for 1/2x28 devices."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 10164,
+    "handbookPriceRoubles": 8500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -844,8 +844,8 @@
         "description": "sightmount"
       }
     },
-    "fleaPriceRoubles": 5000,
-    "handbookPriceRoubles": 2500,
+    "fleaPriceRoubles": 2032,
+    "handbookPriceRoubles": 1720,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1008,8 +1008,8 @@
       "VisibleAmmoRangesString": "1-15",
       "Width": 1
     },
-    "fleaPriceRoubles": 35000,
-    "handbookPriceRoubles": 32500,
+    "fleaPriceRoubles": 7453,
+    "handbookPriceRoubles": 6330,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

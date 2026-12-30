@@ -1,35 +1,14 @@
 {
   "chances": {
-    "equipment": {
-      "ArmorVest": 25,
-      "Headwear": 50,
-      "FirstPrimaryWeapon": 100,
-      "Holster": 20
-    },
     "weaponMods": {
       "mod_pistol_grip": 100,
-      "mod_magazine": 100,
-      "mod_reciever": 100,
       "mod_barrel": 100,
-      "mod_muzzle": 100,
       "mod_gas_block": 100,
-      "mod_handguard": 100,
-      "mod_mount": 100,
-      "mod_tactical_001": 100,
-      "mod_scope": 100,
       "mod_scope_003": 100,
-      "mod_stock": 100,
-      "mod_stock_p": 100,
-      "mod_mount_000": 100,
-      "mod_sight_front": 100,
-      "mod_sight_rear": 100
+      "mod_stock_p": 100
 
     },
     "equipmentMods": {
-      "back_plate": 100,
-      "front_plate": 100,
-      "mod_equipment_000": 1,
-      "mod_nvg": 1,
       "mod_cover": 50,
       "mod_equipment_001": 100,
       "mod_headset": 100,
@@ -46,10 +25,10 @@
       },
       "Holster": {
         "68ded60bbd53f44248ea324f": 11500
+      },
+      "ArmorVest": {
+        "69470492ccfa86b8e1a266fc": 5475
       }
-    },
-    "ArmorVest": {
-      "69470492ccfa86b8e1a266fc": 5475
     },
     "mods": {
       "68b4b52f1a1ff2a6c49ac5be": {
@@ -89,7 +68,7 @@
         "mod_barrel": [ "68dedf5072c1a7878545c9d4" ],
         "mod_reciever": [ "68deec5afbef6b45bea1f051" ],
         "mod_magazine": [ "68deeeb97cbd04a1abd7a74b" ],
-        "mod_mount_000": [ "5a7b483fe899ef0016170d15" ]
+        "mod_mount": [ "5a7b483fe899ef0016170d15" ]
       },
 
       "68deec5afbef6b45bea1f051": {
@@ -134,10 +113,6 @@
           "6998e57bc11d47d1b7f7a063"
         ]
       }
-    },
-    "Ammo": {
-      "Caliber556x45NATO": { "59e690b686f7746c9f75e848": 15 },
-      "Caliber9x19PARA": { "5c0d56a986f774449d5de529": 15000 }
     }
   }
 }

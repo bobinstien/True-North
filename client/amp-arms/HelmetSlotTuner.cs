@@ -33,6 +33,7 @@ namespace C11_TN4_Client.amp_arms
 
         public void Init(HelmetSlotConfig cfg, MountMode mode)
         {
+            Unsubscribe();       // may be set up again for another mount
             _cfg  = cfg;
             _mode = mode;
             _entries = GetEntries();
@@ -105,7 +106,9 @@ namespace C11_TN4_Client.amp_arms
             UpdateTransform();
         }
 
-        private void OnDestroy()
+        private void OnDestroy() => Unsubscribe();
+
+        private void Unsubscribe()
         {
             if (_cfg == null || _entries == null) return;
             foreach (var e in _entries) 

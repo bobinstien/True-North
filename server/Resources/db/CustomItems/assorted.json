@@ -26,8 +26,8 @@
         "description": "alfagrip"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 25500,
+    "fleaPriceRoubles": 3659,
+    "handbookPriceRoubles": 3000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -91,7 +91,7 @@
         "description": "JMAC SS8"
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 31900,
     "handbookPriceRoubles": 25500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -194,8 +194,8 @@
         "description": "illpro"
       }
     },
-    "fleaPriceRoubles": 7500,
-    "handbookPriceRoubles": 2500,
+    "fleaPriceRoubles": 2251,
+    "handbookPriceRoubles": 1910,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

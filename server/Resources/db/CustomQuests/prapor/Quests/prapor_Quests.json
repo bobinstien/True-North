@@ -126,7 +126,7 @@
         "description": "a17953cd9929a8f99f10104c description",
         "failMessageText": "a17953cd9929a8f99f10104c failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63a938b387c76a25c912120f.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -448,10 +448,29 @@
                                     ],
                                     [
                                         "696000ef0493e34c01446f6a"
+                                    ],
+                                    [
+                                        "57ae0171245977343c27bfcf"
+                                    ],
+                                    [
+                                        "6113d6c3290d254f5e6b27db"
+                                    ],
+                                    [
+                                        "5d0a3a58d7ad1a669c15ca14"
+                                    ],
+                                    [
+                                        "67641b461c2eb66ade05dba6"
                                     ]
                                 ]
+                            },
+                            {
+                                "id": "03fba7a4911948988a5339a2",
+                                "dynamicLocale": false,
+                                "conditionType": "Location",
+                                "target": [
+                                    "bigmap"
+                                ]
                             }
-                            
                         ],
                         "id": "6f4777f0ffaeba56f8c8c7f6"
                     },
@@ -487,7 +506,7 @@
         "description": "1d0042c4d002f644b7a660da description",
         "failMessageText": "1d0042c4d002f644b7a660da failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5ac4e02986f774617a185ef2.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "56f40101d2720b2a4d8b45d6",
@@ -649,6 +668,7 @@
                                     "57f3c6bd24597738e730fa2f",
                                     "5a17f98cfcdbcb0980087290",
                                     "5abccb7dd8ce87001773e277",
+                                    "57f4c844245977379d5c14d1",
                                     "6a3fd390c90e2ddc932ee1c6"
                                 ],
                                 "weaponCaliber": [],
@@ -690,7 +710,7 @@
         "description": "48172ee9574eb40f06a4c7c3 description",
         "failMessageText": "48172ee9574eb40f06a4c7c3 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/658afe8fface133e6b66a6e4.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",

@@ -7,7 +7,8 @@
                 "upd": {
                     "UnlimitedCount": true,
                     "StackObjectsCount": 999999,
-                    "BuyRestrictionMax": 2
+                    "BuyRestrictionMax": 2,
+                    "BuyRestrictionCurrent": 0
                 },
                 "parentId": "hideout",
                 "slotId": "hideout"
@@ -34,7 +35,8 @@
                     },
                     "UnlimitedCount": true,
                     "StackObjectsCount": 999999,
-                    "BuyRestrictionMax": 2
+                    "BuyRestrictionMax": 2,
+                    "BuyRestrictionCurrent": 0
                 },
                 "parentId": "hideout",
                 "slotId": "hideout"
@@ -61,7 +63,8 @@
                     },
                     "UnlimitedCount": true,
                     "StackObjectsCount": 999999,
-                    "BuyRestrictionMax": 2
+                    "BuyRestrictionMax": 2,
+                    "BuyRestrictionCurrent": 0
                 },
                 "parentId": "hideout",
                 "slotId": "hideout"
@@ -88,7 +91,8 @@
                     },
                     "UnlimitedCount": true,
                     "StackObjectsCount": 999999,
-                    "BuyRestrictionMax": 2
+                    "BuyRestrictionMax": 2,
+                    "BuyRestrictionCurrent": 0
                 },
                 "parentId": "hideout",
                 "slotId": "hideout"
@@ -113,7 +117,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -136,7 +141,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -147,7 +153,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -158,7 +165,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -169,7 +177,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -192,7 +201,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -215,7 +225,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -226,7 +237,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -237,7 +249,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -248,7 +261,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -259,7 +273,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -270,7 +285,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -281,7 +297,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -292,7 +309,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -303,7 +321,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -314,7 +333,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -325,7 +345,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -336,7 +357,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -347,7 +369,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -358,7 +381,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -369,7 +393,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -380,7 +405,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -391,7 +417,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -408,7 +435,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -431,7 +459,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -448,7 +477,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -465,7 +495,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -494,7 +525,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -511,7 +543,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -528,7 +561,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -551,7 +585,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -562,7 +597,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -573,7 +609,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -608,7 +645,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -649,7 +687,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -684,7 +723,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -719,7 +759,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -754,7 +795,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -789,7 +831,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -812,7 +855,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -835,7 +879,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -846,18 +891,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
-                }
-            },
-            {
-                "_id": "1316e3d17b44e4d41c302abc",
-                "_tpl": "c06000000000000000000004",
-                "parentId": "hideout",
-                "slotId": "hideout",
-                "upd": {
-                    "StackObjectsCount": 1,
-                    "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -868,7 +903,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -879,7 +915,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -890,7 +927,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -901,7 +939,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -912,7 +951,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -923,7 +963,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             }
         ],
@@ -931,7 +972,7 @@
             "6a889ddb1bb8d30b2b974e2e": [
                 [
                     {
-                        "count": 29500,
+                        "count": 68500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -971,7 +1012,7 @@
             "afc3e4200c9ff0e2cb84cffa": [
                 [
                     {
-                        "count": 45000,
+                        "count": 14000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -979,7 +1020,7 @@
             "559dc64f039fe20ec2cb1027": [
                 [
                     {
-                        "count": 45000,
+                        "count": 14000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -987,7 +1028,7 @@
             "713c5d1d67c55175b7c9b844": [
                 [
                     {
-                        "count": 45000,
+                        "count": 14000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1003,7 +1044,7 @@
             "5d558a9647f47a091fdb1454": [
                 [
                     {
-                        "count": 45000,
+                        "count": 220500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1043,7 +1084,7 @@
             "f70b1ad3ff6d313180cba53d": [
                 [
                     {
-                        "count": 45000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1051,7 +1092,7 @@
             "178972fe67e9d4c92c733445": [
                 [
                     {
-                        "count": 45000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1059,7 +1100,7 @@
             "cd7dd3177ddf2696750523c0": [
                 [
                     {
-                        "count": 38000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1067,7 +1108,7 @@
             "e7a1ddd7bd4524b8dc63d7dc": [
                 [
                     {
-                        "count": 52000,
+                        "count": 78500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1107,7 +1148,7 @@
             "8bafbe9569956a7cd2a49c35": [
                 [
                     {
-                        "count": 31000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1115,7 +1156,7 @@
             "b92978dd11a9a6a1832d1bf8": [
                 [
                     {
-                        "count": 41000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1123,7 +1164,7 @@
             "dcdd17f6d4a1aca654d3eb56": [
                 [
                     {
-                        "count": 34000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1131,7 +1172,7 @@
             "a7813259cd57e1bac53e71ae": [
                 [
                     {
-                        "count": 44000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1139,7 +1180,7 @@
             "72ee2cc5588ac5cb4828a0fb": [
                 [
                     {
-                        "count": 67000,
+                        "count": 72000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1147,7 +1188,7 @@
             "1d0bee824a3b8a06d5e54abf": [
                 [
                     {
-                        "count": 74000,
+                        "count": 81500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1179,7 +1220,7 @@
             "f03e3f59122bb21a05df9e7a": [
                 [
                     {
-                        "count": 52000,
+                        "count": 63500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1187,7 +1228,7 @@
             "e1eaae5f6274f4033a2480f1": [
                 [
                     {
-                        "count": 43000,
+                        "count": 63500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1195,7 +1236,7 @@
             "48b28441c936bb89e7d7b2c7": [
                 [
                     {
-                        "count": 45000,
+                        "count": 68500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1235,7 +1276,7 @@
             "bdab661505687021605ef59c": [
                 [
                     {
-                        "count": 279000,
+                        "count": 274000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1243,7 +1284,7 @@
             "61c49c57ff50f0fa79d16a88": [
                 [
                     {
-                        "count": 288000,
+                        "count": 379000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1251,7 +1292,7 @@
             "ef894608a7e3c399cafe7510": [
                 [
                     {
-                        "count": 288000,
+                        "count": 484000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1259,7 +1300,7 @@
             "de1fdf8aa54d9a0f7287577c": [
                 [
                     {
-                        "count": 271000,
+                        "count": 337000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1267,7 +1308,7 @@
             "06aa0900e91fd227af8a32eb": [
                 [
                     {
-                        "count": 48000,
+                        "count": 68500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1275,7 +1316,7 @@
             "84d909bbcfe06daaa7eb6596": [
                 [
                     {
-                        "count": 49000,
+                        "count": 68500,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1283,7 +1324,7 @@
             "885ec20222461068391e9f58": [
                 [
                     {
-                        "count": 45000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1291,15 +1332,7 @@
             "8d553f731b1d7950d5a5c164": [
                 [
                     {
-                        "count": 45000,
-                        "_tpl": "5449016a4bdc2d6f028b456f"
-                    }
-                ]
-            ],
-            "1316e3d17b44e4d41c302abc": [
-                [
-                    {
-                        "count": 45000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1307,7 +1340,7 @@
             "36d801ba5437646f9c28db41": [
                 [
                     {
-                        "count": 41000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1315,7 +1348,7 @@
             "6b0586d056b42e547216babd": [
                 [
                     {
-                        "count": 41000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1323,7 +1356,7 @@
             "52d7caa043d31196c9fb5383": [
                 [
                     {
-                        "count": 44000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1331,7 +1364,7 @@
             "d43e785bb9f8445bdb15b581": [
                 [
                     {
-                        "count": 44000,
+                        "count": 54000,
                         "_tpl": "5449016a4bdc2d6f028b456f"
                     }
                 ]
@@ -1400,7 +1433,6 @@
             "84d909bbcfe06daaa7eb6596": 1,
             "885ec20222461068391e9f58": 4,
             "8d553f731b1d7950d5a5c164": 4,
-            "1316e3d17b44e4d41c302abc": 4,
             "36d801ba5437646f9c28db41": 2,
             "6b0586d056b42e547216babd": 2,
             "52d7caa043d31196c9fb5383": 2,

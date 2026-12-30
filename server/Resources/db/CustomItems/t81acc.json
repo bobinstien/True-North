@@ -88,8 +88,8 @@
         "description": "Magpul zhuk "
       }
     },
-    "fleaPriceRoubles": 48000,
-    "handbookPriceRoubles": 47000,
+    "fleaPriceRoubles": 22512,
+    "handbookPriceRoubles": 18000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -194,8 +194,8 @@
         "description": "Magpul MOE "
       }
     },
-    "fleaPriceRoubles": 18000,
-    "handbookPriceRoubles": 17000,
+    "fleaPriceRoubles": 11256,
+    "handbookPriceRoubles": 9000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,

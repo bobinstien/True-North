@@ -54,8 +54,8 @@
         "description": "Its  a STANAG. Comes in 22lr"
       }
     },
-    "fleaPriceRoubles": 17500,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 2551,
+    "handbookPriceRoubles": 2100,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -577,8 +577,8 @@
         "description": "Its  a barrel. Comes in 22lr"
       }
     },
-    "fleaPriceRoubles": 17500,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 5252,
+    "handbookPriceRoubles": 4460,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

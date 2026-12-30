@@ -16,7 +16,8 @@
           "FireMode": {
             "FireMode": "single"
           },
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -141,7 +142,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -152,7 +154,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -163,7 +166,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -174,7 +178,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -185,7 +190,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -196,7 +202,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -207,7 +214,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -218,7 +226,8 @@
         "upd": {
           "StackObjectsCount": 99,
           "UnlimitedCount": true,
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -236,7 +245,8 @@
           "FireMode": {
             "FireMode": "single"
           },
-          "BuyRestrictionMax": 1
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0
         }
       },
       {
@@ -286,7 +296,7 @@
       "693b0bac9ced2ab5fcda59a9": [
         [
           {
-            "count": 129000,
+            "count": 183500,
             "_tpl": "5449016a4bdc2d6f028b456f"
           }
         ]
@@ -358,7 +368,7 @@
       "4a3e2b633c6f087807d1d7b5": [
         [
           {
-            "count": 48500,
+            "count": 119000,
             "_tpl": "5449016a4bdc2d6f028b456f"
           }
         ]

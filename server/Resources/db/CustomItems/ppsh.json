@@ -121,7 +121,7 @@
         "description": "Replacement receiver for the PPSh with handguard and optics mount interfaces."
       }
     },
-    "fleaPriceRoubles": 42000,
+    "fleaPriceRoubles": 46200,
     "handbookPriceRoubles": 42000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -379,7 +379,7 @@
         "description": "Picatinny handguard adapted for the PPSh."
       }
     },
-    "fleaPriceRoubles": 28000,
+    "fleaPriceRoubles": 30800,
     "handbookPriceRoubles": 28000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -575,7 +575,7 @@
         "description": "Low-profile Picatinny optics base for the PPSh modern reciever."
       }
     },
-    "fleaPriceRoubles": 16000,
+    "fleaPriceRoubles": 17600,
     "handbookPriceRoubles": 16000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -718,7 +718,7 @@
         "Description": "Threaded barrel for PPSh; compatible with basegame barrel slot."
       }
     },
-    "fleaPriceRoubles": 35000,
+    "fleaPriceRoubles": 38500,
     "handbookPriceRoubles": 35000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -890,8 +890,8 @@
         "Description": "Adapter that allows AR buffer-tube stocks on a PPSh build."
       }
     },
-    "fleaPriceRoubles": 19000,
-    "handbookPriceRoubles": 19000,
+    "fleaPriceRoubles": 19580,
+    "handbookPriceRoubles": 17800,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1075,8 +1075,8 @@
         "Description": "FAB Defense SKS-pattern stock adapted for PPSh with a buffer-tube adapter."
       }
     },
-    "fleaPriceRoubles": 36000,
-    "handbookPriceRoubles": 36000,
+    "fleaPriceRoubles": 28000,
+    "handbookPriceRoubles": 23800,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

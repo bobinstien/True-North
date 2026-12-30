@@ -23,8 +23,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Has had it's headband removed. Manufactured by 3M Peltor. Coyote color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
 
@@ -86,8 +86,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Has had it's headband removed. Manufactured by 3M Peltor. Coyote color version."
       }
     },
-    "fleaPriceRoubles": 165500,
-    "handbookPriceRoubles": 175500,
+    "fleaPriceRoubles": 87920,
+    "handbookPriceRoubles": 74760,
     "addtoBots": false,
     "addtoSpecialSlots": false,
 
@@ -148,8 +148,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Has had it's headband removed. Manufactured by 3M Peltor. Coyote color version."
       }
     },
-    "fleaPriceRoubles": 75500,
-    "handbookPriceRoubles": 65500,
+    "fleaPriceRoubles": 53760,
+    "handbookPriceRoubles": 45710,
     "addtoBots": false,
     "addtoSpecialSlots": false,
 
@@ -210,8 +210,8 @@
         "description": "An advanced communication headset equipped with  omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by Ops-Core. Black color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -252,8 +252,8 @@
         "description": "An advanced communication headset equipped with  omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by Ops-Core. Foliage Green color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 78052,
+    "handbookPriceRoubles": 66370,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -294,8 +294,8 @@
         "description": "An advanced communication headset equipped with  omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by Ops-Core. Ranger Green color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 78052,
+    "handbookPriceRoubles": 66370,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -336,8 +336,8 @@
         "description": "An advanced communication headset equipped with  omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by Ops-Core. Tan99 color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 78052,
+    "handbookPriceRoubles": 66370,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -379,8 +379,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -421,8 +421,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. All Black Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -463,8 +463,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. MultiCam Black version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -474,7 +474,8 @@
       { "containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 150 }
     ],
     "addtoSecureFilters": true,
-    "addtoTraders": true,
+    "addtoItemBlacklist": true,
+    "addtoTraders": false,
     "traders": {
       "RAGMAN": {
         "c06b00000000000000000003": {
@@ -505,8 +506,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. Universal Camo Pattern version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60306,
+    "handbookPriceRoubles": 51280,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -516,7 +517,8 @@
       { "containerName": "LOOTCONTAINER_WOODEN_CRATE", "probability": 150 }
     ],
     "addtoSecureFilters": true,
-    "addtoTraders": true,
+    "addtoItemBlacklist": true,
+    "addtoTraders": false,
     "traders": {
       "RAGMAN": {
         "c06b00000000000000000004": {
@@ -548,8 +550,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. Tan color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -590,8 +592,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -632,8 +634,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. All Black Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -674,8 +676,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by 3M Peltor. MultiCam Black version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -717,8 +719,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by MSA. Forest Green color version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -759,8 +761,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by MSA. Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -801,8 +803,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by MSA. All Black Desert Night Camo version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -845,8 +847,8 @@
         "description": "A communication headset equipped with a microphone and omnidirectional high-fidelity speakers that are optimized for voice communication and capable of picking up sounds with high sensitivity. Manufactured by MSA. MultiCam Black version."
       }
     },
-    "fleaPriceRoubles": 65500,
-    "handbookPriceRoubles": 75500,
+    "fleaPriceRoubles": 60480,
+    "handbookPriceRoubles": 51420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

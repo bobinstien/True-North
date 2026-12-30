@@ -1,15 +1,6 @@
 ﻿{
   "chances": {
-    "equipment": {
-      "TacticalVest": 50,
-      "Holster": 50,
-      "Headwear": 50
-    },
     "equipmentMods": {
-      "back_plate": 75,
-      "front_plate": 100,
-      "mod_equipment_000": 10,
-      "mod_nvg": 5,
       "mod_cover": 100,
       "mod_equipment_001": 75,
       "mod_headset": 100,
@@ -17,13 +8,7 @@
 
     },
     "weaponMods": {
-      "mod_barrel": 100,
-      "mod_reciever": 100,
-      "mod_sight_rear": 50,
-      "mod_sight_front": 100,
-      "mod_muzzle": 100,
-      "mod_magazine": 100,
-      "mod_scope": 100
+      "mod_barrel": 100
 
     }
   },
@@ -121,11 +106,6 @@
         "mod_headset": [
           "6917c23f71eb4b42ea95584b"
         ]
-      }
-    },
-    "Ammo": {
-      "Caliber9x19PARA": {
-        "5efb0da7a29a85116f6ea05f": 1
       }
     }
   }

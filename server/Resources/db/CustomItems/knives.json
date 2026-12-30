@@ -35,7 +35,7 @@
       }
     },
     "fleaPriceRoubles": 45000,
-    "handbookPriceRoubles": 45000,
+    "handbookPriceRoubles": 38280,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -163,7 +163,7 @@
       }
     },
     "fleaPriceRoubles": 18000,
-    "handbookPriceRoubles": 18000,
+    "handbookPriceRoubles": 15310,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -227,7 +227,7 @@
       }
     },
     "fleaPriceRoubles": 12000,
-    "handbookPriceRoubles": 12000,
+    "handbookPriceRoubles": 10200,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -290,8 +290,8 @@
         "description": "A rugged, heavy-duty military combat knife with excellent reach and slashing capabilities."
       }
     },
-    "fleaPriceRoubles": 32000,
-    "handbookPriceRoubles": 32000,
+    "fleaPriceRoubles": 31516,
+    "handbookPriceRoubles": 26800,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -355,7 +355,7 @@
       }
     },
     "fleaPriceRoubles": 24000,
-    "handbookPriceRoubles": 24000,
+    "handbookPriceRoubles": 20410,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

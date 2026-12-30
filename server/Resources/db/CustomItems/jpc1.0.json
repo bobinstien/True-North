@@ -8,9 +8,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -22,7 +22,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/jpc1-aor1.bundle",
         "rcid": ""
@@ -122,11 +122,11 @@
       "en": {
         "name": "JPC 1.0 AOR1",
         "shortName": "JPC 1.0 AOR1",
-        "description": "bin laden "
+        "description": "A Crye Precision Jumpable Plate Carrier 1.0 in AOR1 desert. Plates, straps and a cummerbund and nothing else: about as light as a plate carrier gets, with no storage of its own."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 50400,
+    "handbookPriceRoubles": 42850,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -160,9 +160,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -174,7 +174,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/jpc1-aor2.bundle",
         "rcid": ""
@@ -274,11 +274,11 @@
       "en": {
         "name": "JPC 1.0 AOR2",
         "shortName": "JPC 1.0 AOR2",
-        "description": "bin laden "
+        "description": "A Crye Precision Jumpable Plate Carrier 1.0 in AOR2 woodland. Plates, straps and a cummerbund and nothing else: about as light as a plate carrier gets, with no storage of its own."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 50400,
+    "handbookPriceRoubles": 42850,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -312,9 +312,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -326,7 +326,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/jpc1-cadpat-mt.bundle",
         "rcid": ""
@@ -426,16 +426,33 @@
       "en": {
         "name": "JPC 1.0 cadpat mt",
         "shortName": "JPC 1.0 cadpat mt",
-        "description": "bin laden "
+        "description": "A Crye Precision Jumpable Plate Carrier 1.0 in CADPAT MT multi-terrain. Plates, straps and a cummerbund and nothing else: about as light as a plate carrier gets, with no storage of its own."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 52528,
+    "handbookPriceRoubles": 44660,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
-    "addtoStaticLootContainers": false,
-    "staticLootContainers": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_PMC_BODY",
+        "probability": 1200
+      },
+      {
+        "containerName": "LOOTCONTAINER_DUFFLE_BAG",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_DEAD_SCAV",
+        "probability": 300
+      }
+    ],
     "addtoSecureFilters": false,
     "addtoTraders": false,
     "traders": {
@@ -464,9 +481,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -478,7 +495,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/jpc1-cadpat-tw.bundle",
         "rcid": ""
@@ -578,16 +595,33 @@
       "en": {
         "name": "JPC 1.0 CADPAT TW",
         "shortName": "JPC 1.0 CADPAT TW",
-        "description": "bin laden "
+        "description": "A Crye Precision Jumpable Plate Carrier 1.0 in CADPAT TW temperate woodland. Plates, straps and a cummerbund and nothing else: about as light as a plate carrier gets, with no storage of its own."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 52528,
+    "handbookPriceRoubles": 44660,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
-    "addtoStaticLootContainers": false,
-    "staticLootContainers": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_PMC_BODY",
+        "probability": 1200
+      },
+      {
+        "containerName": "LOOTCONTAINER_DUFFLE_BAG",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_DEAD_SCAV",
+        "probability": 300
+      }
+    ],
     "addtoSecureFilters": false,
     "addtoTraders": false,
     "traders": {

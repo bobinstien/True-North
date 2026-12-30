@@ -161,7 +161,7 @@ namespace C11_TN4_Client.Core
 
                 _blendT = Mathf.MoveTowards(
                     _blendT, _targetBlendT,
-                    Time.deltaTime * Mathf.Max(0.01f, C11Plugin.ForearmBlendSpeed.Value));
+                    Time.deltaTime / Mathf.Max(0.01f, C11Plugin.ForearmBlendTime.Value));
             }
 
             ApplyLayerWeight(leftHandBusy);

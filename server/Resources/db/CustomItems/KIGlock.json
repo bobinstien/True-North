@@ -381,7 +381,7 @@
     "modSlot": [
       "mod_barrel"
     ],
-    "fleaPriceRoubles": 14260,
+    "fleaPriceRoubles": 14000,
     "handbookPriceRoubles": 11660,
     "addtoTraders": false,
     "addtoBots": false,
@@ -489,8 +489,8 @@
     "modSlot": [
       "mod_reciever"
     ],
-    "fleaPriceRoubles": 43790,
-    "handbookPriceRoubles": 42000,
+    "fleaPriceRoubles": 44517,
+    "handbookPriceRoubles": 40470,
     "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
@@ -569,8 +569,8 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "fleaPriceRoubles": 23215,
-    "handbookPriceRoubles": 21650,
+    "fleaPriceRoubles": 14000,
+    "handbookPriceRoubles": 11500,
     "addtoTraders": false,
     "addtoBots": true,
     "addtoStaticLootContainers": false,
@@ -632,8 +632,8 @@
     "modSlot": [
       "mod_muzzle"
     ],
-    "fleaPriceRoubles": 22900,
-    "handbookPriceRoubles": 27280,
+    "fleaPriceRoubles": 25200,
+    "handbookPriceRoubles": 21420,
     "addtoTraders": false,
     "addtoBots": true,
     "addtoStaticLootContainers": false,
@@ -680,8 +680,8 @@
         "description": "AAFrontSight"
       }
     },
-    "fleaPriceRoubles": 18000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 2851,
+    "handbookPriceRoubles": 2420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -740,8 +740,8 @@
         "description": "AARSight"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3001,
+    "handbookPriceRoubles": 2550,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -825,8 +825,8 @@
         "description": "kioptic"
       }
     },
-    "fleaPriceRoubles": 5000,
-    "handbookPriceRoubles": 2500,
+    "fleaPriceRoubles": 2101,
+    "handbookPriceRoubles": 1780,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

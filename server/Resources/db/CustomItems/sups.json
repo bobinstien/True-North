@@ -53,8 +53,8 @@
         "description": "The Multi-Flow Modular Design (MFMD) is Strategic Science's take on a fully modular direct-thread suppressor. The 5.56 core can run alone as a compact can or accept SD and SDX front extensions to trade length and weight for deeper sound and flash suppression, letting the shooter tune the signature to the mission."
       }
     },
-    "fleaPriceRoubles": 82000,
-    "handbookPriceRoubles": 75000,
+    "fleaPriceRoubles": 30766,
+    "handbookPriceRoubles": 26160,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -122,8 +122,8 @@
         "description": "The 7.62 build of the MFMD modular platform. A stainless and titanium core rated for full-power .308, it tames the sharper impulse of the cartridge while holding point of impact through long strings, at the cost of the added length and mass a magnum-capable can demands."
       }
     },
-    "fleaPriceRoubles": 112000,
-    "handbookPriceRoubles": 100000,
+    "fleaPriceRoubles": 40521,
+    "handbookPriceRoubles": 34450,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -191,8 +191,8 @@
         "description": "A magnum-rated MFMD core built for .338 Lapua Magnum. Heavier baffles and a longer body absorb the tremendous muzzle energy of the round, cutting flash and blast that would otherwise be blinding — essential for staying concealed behind a big-bore precision rifle."
       }
     },
-    "fleaPriceRoubles": 160000,
-    "handbookPriceRoubles": 145000,
+    "fleaPriceRoubles": 56280,
+    "handbookPriceRoubles": 47850,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -264,8 +264,8 @@
         "description": "The largest MFMD, a heavyweight can rated for .50-caliber rifles. It will never make a .50 quiet, but it meaningfully reduces the concussive blast, flash and recoil impulse of the platform — at a weight and length penalty that only a bipod-fed anti-materiel rifle can carry comfortably."
       }
     },
-    "fleaPriceRoubles": 230000,
-    "handbookPriceRoubles": 210000,
+    "fleaPriceRoubles": 75040,
+    "handbookPriceRoubles": 63800,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -333,8 +333,8 @@
         "description": "The SD front extension threads onto the MFMD 5.56 core, adding a short expansion section that noticeably deepens sound suppression and softens recoil in exchange for a modest gain in length and weight. The mid-length option when a shooter wants more signature reduction without going full-size."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 50000,
+    "fleaPriceRoubles": 18009,
+    "handbookPriceRoubles": 15310,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -400,8 +400,8 @@
         "description": "The SDX is the long front extension for the MFMD 5.56 core, maximizing baffle volume for the quietest, flattest-shooting configuration the system offers. It carries the heaviest length and ergonomics penalty of the extensions, best suited to deliberate, low-signature work rather than fast handling."
       }
     },
-    "fleaPriceRoubles": 85000,
-    "handbookPriceRoubles": 78000,
+    "fleaPriceRoubles": 27014,
+    "handbookPriceRoubles": 22970,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

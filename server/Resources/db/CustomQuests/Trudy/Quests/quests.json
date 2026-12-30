@@ -124,7 +124,7 @@
         "description": "b5bf970789c42622bb4e081b description",
         "failMessageText": "b5bf970789c42622bb4e081b failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/65899d03adeac0191c51e880.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -400,7 +400,12 @@
                                     "669fa39b48fc9f8db6035a0c",
                                     "669fa3d876116c89840b1217",
                                     "669fa3f88abd2662d80eee77",
-                                    "669fa409933e898cce0c2166"
+                                    "669fa409933e898cce0c2166",
+                                    "61a4c8884f95bc3b2c5dc96f",
+                                    "624c2e8614da335f1e034d8c",
+                                    "68ded60bbd53f44248ea324f",
+                                    "6984ea4cd22cdc3936de0b77",
+                                    "6a1087fe49f3a17012a302ef"
                                 ],
                                 "weaponCaliber": [],
                                 "weaponModsExclusive": [],
@@ -469,7 +474,7 @@
         "description": "f6ba78fc7fecb7de446cadcf description",
         "failMessageText": "f6ba78fc7fecb7de446cadcf failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/60c373b71d348838124696ea.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -798,7 +803,7 @@
         "description": "3e3101701f39f706b853ba04 description",
         "failMessageText": "3e3101701f39f706b853ba04 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5ae3260986f7745b3e3bf2a7.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -977,7 +982,7 @@
         "description": "2874e100727e143d47a366be description",
         "failMessageText": "2874e100727e143d47a366be failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5979d3f986f7746d08051ce0.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "55f2d3fd4bdc2d5f408b4567",
@@ -1034,9 +1039,45 @@
                             "upd": {
                                 "StackObjectsCount": 1
                             }
+                        },
+                        {
+                            "_id": "615ba5c42bb79ba0ffa9e869",
+                            "_tpl": "69584fdca0ffe7c97b21a203",
+                            "parentId": "c4341d3a204c996587032555",
+                            "slotId": "mod_barrel"
+                        },
+                        {
+                            "_id": "d6c8d508c342a3c42ded61ba",
+                            "_tpl": "695845555bfd8faa2421a1f3",
+                            "parentId": "615ba5c42bb79ba0ffa9e869",
+                            "slotId": "mod_muzzle"
+                        },
+                        {
+                            "_id": "8b8a026f6b3708fe0be52753",
+                            "_tpl": "695843696bfb3ee57c21a1ec",
+                            "parentId": "615ba5c42bb79ba0ffa9e869",
+                            "slotId": "mod_handguard"
+                        },
+                        {
+                            "_id": "dbd45251e40ef0651ee52848",
+                            "_tpl": "6958422e405f99550021a1ea",
+                            "parentId": "c4341d3a204c996587032555",
+                            "slotId": "mod_stock"
+                        },
+                        {
+                            "_id": "93cdbc0fcebbfb3cdd15a7f1",
+                            "_tpl": "695844d86dcde47c9021a1f1",
+                            "parentId": "c4341d3a204c996587032555",
+                            "slotId": "mod_sight"
+                        },
+                        {
+                            "_id": "3d3b502e101271129976e119",
+                            "_tpl": "695849c97bbef3c79621a200",
+                            "parentId": "c4341d3a204c996587032555",
+                            "slotId": "mod_magazine"
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "c4341d3a204c996587032555",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1060,7 +1101,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "803bf33c220239fc1aebf4e9",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1084,7 +1125,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "ef1f64aed5b9d15bcd903e33",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1108,7 +1149,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "0066dcc96515f6cd67797920",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1132,7 +1173,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "d7f15879c3674f41338469b0",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1156,7 +1197,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "1f1641d7d6d9e0c5f7c633cd",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1180,7 +1221,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "d4dd2a75e4384c1e72b552d3",
                     "traderId": "699f89c757994beece5cf7e1"
                 },
@@ -1204,7 +1245,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "84be4afa2cc40cd9dd0e47eb",
                     "traderId": "699f89c757994beece5cf7e1"
                 }
@@ -1401,7 +1442,7 @@
         "description": "0d8c673237a6a3b2a5b27b36 description",
         "failMessageText": "0d8c673237a6a3b2a5b27b36 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/60cb3814f09d61072d6cf211.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -2089,7 +2130,7 @@
         "description": "2eab80d5df5e35d9dad00751 description",
         "failMessageText": "2eab80d5df5e35d9dad00751 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d67b2a086f774131e206c05.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -2501,7 +2542,7 @@
         "description": "588bffafb81359db143eef09 description",
         "failMessageText": "588bffafb81359db143eef09 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/67dabeaceec5372724076730.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -3012,7 +3053,7 @@
         "description": "27edafb87f43010721a77e2d description",
         "failMessageText": "27edafb87f43010721a77e2d failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5b47867286f7744d1a393de9.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -3303,7 +3344,12 @@
                                     "669fa39b48fc9f8db6035a0c",
                                     "669fa3d876116c89840b1217",
                                     "669fa3f88abd2662d80eee77",
-                                    "669fa409933e898cce0c2166"
+                                    "669fa409933e898cce0c2166",
+                                    "61a4c8884f95bc3b2c5dc96f",
+                                    "624c2e8614da335f1e034d8c",
+                                    "68ded60bbd53f44248ea324f",
+                                    "6984ea4cd22cdc3936de0b77",
+                                    "6a1087fe49f3a17012a302ef"
                                 ],
                                 "weaponCaliber": [],
                                 "weaponModsExclusive": [],
@@ -3414,7 +3460,7 @@
         "description": "3c90d381f8c8fd7b4cad7a05 description",
         "failMessageText": "3c90d381f8c8fd7b4cad7a05 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63aae950f83fd6083938904c.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -3797,7 +3843,7 @@
         "description": "2de02c7e51d3bfda551dea06 description",
         "failMessageText": "2de02c7e51d3bfda551dea06 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5979ef2a86f77431185415c3.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -3854,6 +3900,30 @@
                             "upd": {
                                 "StackObjectsCount": 1
                             }
+                        },
+                        {
+                            "_id": "85528abff4fe5df1177aa90e",
+                            "_tpl": "6a10b66c1ad901f6b852f55a",
+                            "parentId": "54d5c4c00eb7826f25bfcc1c",
+                            "slotId": "mod_barrel"
+                        },
+                        {
+                            "_id": "19d71d7aad66120f858d0d63",
+                            "_tpl": "6a10b6fac0c2827bb252f55e",
+                            "parentId": "54d5c4c00eb7826f25bfcc1c",
+                            "slotId": "mod_reciever"
+                        },
+                        {
+                            "_id": "5119be935e25593cd109768c",
+                            "_tpl": "6a10b867bc3d46c41552f566",
+                            "parentId": "19d71d7aad66120f858d0d63",
+                            "slotId": "mod_rear_sight"
+                        },
+                        {
+                            "_id": "6f4588b19a5d911b97ac5822",
+                            "_tpl": "6a10b78858b039730552f561",
+                            "parentId": "54d5c4c00eb7826f25bfcc1c",
+                            "slotId": "mod_magazine"
                         }
                     ],
                     "loyaltyLevel": 4,
@@ -4685,7 +4755,7 @@
         "description": "2b8e8449278a6a2b3b5fedda description",
         "failMessageText": "2b8e8449278a6a2b3b5fedda failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/quads.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -4897,7 +4967,7 @@
         "description": "a2e5e5953e70c190610b9582 description",
         "failMessageText": "a2e5e5953e70c190610b9582 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d69470786f774238a38d844.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -5060,7 +5130,14 @@
                                     "6176aca650224f204c1da3fb",
                                     "627e14b21713922ded6f2c15",
                                     "673cab3e03c6a20581028bc1",
-                                    "67d0576f29f580ebc10efd08"
+                                    "67d0576f29f580ebc10efd08",
+                                    "6a1b2c3d4e5f6a7b8c9d0e20",
+                                    "69e25b7dda6365b5b8ff187b",
+                                    "643ea5b23db6f9f57107d9fd",
+                                    "645e0c6b3b381ede770e1cc9",
+                                    "5c501a4d2e221602b412b540",
+                                    "69ea94d9735c0ab5f2bbee67",
+                                    "6928b6bf523e7af9a6ed2cec"
                                 ],
                                 "weaponCaliber": [],
                                 "weaponModsExclusive": [],
@@ -5119,7 +5196,7 @@
         "description": "043bcfe767caaf0b3410f4ab description",
         "failMessageText": "043bcfe767caaf0b3410f4ab failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/biathlon.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -5260,7 +5337,7 @@
         "description": "8537b2900dc18de7dcc693ba description",
         "failMessageText": "8537b2900dc18de7dcc693ba failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/676985db8f72b5be4f0de40c.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -5703,7 +5780,7 @@
         "description": "e9e68ba476098e91b83371da description",
         "failMessageText": "e9e68ba476098e91b83371da failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63aae9613606f31cf40e5a7b.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "5704e3c2d2720bac5b8b4567",
@@ -5762,7 +5839,7 @@
                             }
                         }
                     ],
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 2,
                     "target": "b3f904df6d3547719cf1e8a8",
                     "traderId": "699f89c757994beece5cf7e1"
                 }
@@ -5899,7 +5976,7 @@
         "description": "7720ea3d6f398d73dd2c5c07 description",
         "failMessageText": "7720ea3d6f398d73dd2c5c07 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63aae970f83fd6083938904e.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -6085,7 +6162,9 @@
                                     "65fb023261d5829b2d090755",
                                     "661ceb1b9311543c7104149b",
                                     "661cec09b2c6356b4d0c7a36",
-                                    "676176d362e0497044079f4c"
+                                    "676176d362e0497044079f4c",
+                                    "6a1b2c3d4e5f6a7b8c9d0e20",
+                                    "69e25b7dda6365b5b8ff187b"
                                 ],
                                 "weaponCaliber": [],
                                 "weaponModsExclusive": [],
@@ -6144,7 +6223,7 @@
         "description": "476f012eed905115ed8b9be8 description",
         "failMessageText": "476f012eed905115ed8b9be8 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5a27cafa86f77424e20615d6.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -6351,7 +6430,7 @@
         "description": "21dc78ad38f27f51748d6817 description",
         "failMessageText": "21dc78ad38f27f51748d6817 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d6e860186f774460f1f0602.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -6504,7 +6583,6 @@
                                 "weapon": [
                                     "67d0576f29f580ebc10efd08",
                                     "5cadfbf7ae92152ac412eeef",
-                                    "633ec7c2a6918cb895019c6c",
                                     "5fc22d7c187fea44d52eda44",
                                     "627e14b21713922ded6f2c15",
                                     "673cab3e03c6a20581028bc1"
@@ -6566,7 +6644,7 @@
         "description": "4b902e814e7ea1b97ae580df description",
         "failMessageText": "4b902e814e7ea1b97ae580df failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63aae96a435ab5742b4e407a.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -6740,7 +6818,7 @@
         "description": "73e23ee141737a1360bdad9d description",
         "failMessageText": "73e23ee141737a1360bdad9d failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/meeting.jpg",
+        "image": "/files/quest/icon/676985ca623506dc1c0432ee.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -6978,7 +7056,7 @@
         "description": "52420c500d67cd4894b58287 description",
         "failMessageText": "52420c500d67cd4894b58287 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/meeting.jpg",
+        "image": "/files/quest/icon/5e4d3a5186f77464185227f3.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -7234,7 +7312,7 @@
         "description": "69b18f020d3977c5dfe92464 description",
         "failMessageText": "69b18f020d3977c5dfe92464 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/meeting.jpg",
+        "image": "/files/quest/icon/67dabe96ce062f412503a354.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -7491,7 +7569,7 @@
         "description": "dd5fcfec4ffbb4c2d3a38554 description",
         "failMessageText": "dd5fcfec4ffbb4c2d3a38554 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/meeting.jpg",
+        "image": "/files/quest/icon/63aaec53e842787ad21356a3.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -7567,7 +7645,7 @@
                     "isHidden": false,
                     "type": "AssortmentUnlock",
                     "unknown": false,
-                    "loyaltyLevel": 3,
+                    "loyaltyLevel": 4,
                     "target": "840a971299c43ccb17cbddd1",
                     "traderId": "699f89c757994beece5cf7e1",
                     "items": [
@@ -7648,7 +7726,7 @@
                                 "target": "Savage",
                                 "value": 1,
                                 "weapon": [
-                                    "5447e1d04bdc2dff2f8b4567",
+                                    "54491bb74bdc2d09088b4567",
                                     "57cd379a24597778e7682ecf",
                                     "57e26ea924597715ca604a09",
                                     "57e26fc7245977162a14b800",
@@ -7669,6 +7747,7 @@
                                     "6540d2162ae6d96b540afcaf",
                                     "65ca457b4aafb5d7fc0dcb5d",
                                     "664a5428d5e33a713b622379",
+                                    "670ad7f1ad195290cd00da7a",
                                     "674d90b55704568fe60bc8f5",
                                     "679ba90d269ddfea47012159",
                                     "69f3de69ac93bcc7b9e34f71",
@@ -7717,7 +7796,7 @@
         "description": "e22e899afe94390178c669a5 description",
         "failMessageText": "e22e899afe94390178c669a5 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/67dabe9b577af00877075624.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -7887,7 +7966,7 @@
                                 "target": "AnyPmc",
                                 "value": 1,
                                 "weapon": [
-                                    "5447e1d04bdc2dff2f8b4567",
+                                    "54491bb74bdc2d09088b4567",
                                     "57cd379a24597778e7682ecf",
                                     "57e26ea924597715ca604a09",
                                     "57e26fc7245977162a14b800",
@@ -7908,6 +7987,7 @@
                                     "6540d2162ae6d96b540afcaf",
                                     "65ca457b4aafb5d7fc0dcb5d",
                                     "664a5428d5e33a713b622379",
+                                    "670ad7f1ad195290cd00da7a",
                                     "674d90b55704568fe60bc8f5",
                                     "679ba90d269ddfea47012159",
                                     "69f3de69ac93bcc7b9e34f71",
@@ -7956,7 +8036,7 @@
         "description": "4f03d21d73512ef4cf5bc56e description",
         "failMessageText": "4f03d21d73512ef4cf5bc56e failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d67b41686f774368e1b78df.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -8126,7 +8206,7 @@
                                 "target": "AnyPmc",
                                 "value": 1,
                                 "weapon": [
-                                    "5447e1d04bdc2dff2f8b4567",
+                                    "54491bb74bdc2d09088b4567",
                                     "57cd379a24597778e7682ecf",
                                     "57e26ea924597715ca604a09",
                                     "57e26fc7245977162a14b800",
@@ -8147,6 +8227,7 @@
                                     "6540d2162ae6d96b540afcaf",
                                     "65ca457b4aafb5d7fc0dcb5d",
                                     "664a5428d5e33a713b622379",
+                                    "670ad7f1ad195290cd00da7a",
                                     "674d90b55704568fe60bc8f5",
                                     "679ba90d269ddfea47012159",
                                     "69f3de69ac93bcc7b9e34f71",
@@ -8177,7 +8258,7 @@
         "description": "19b58344b24a7dff257d2633 description",
         "failMessageText": "19b58344b24a7dff257d2633 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5981c96e86f77477920d1a04.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -8257,7 +8338,7 @@
         "traderId": "699f89c757994beece5cf7e1",
         "type": "Elimination",
         "location": "any",
-        "image": "/files/quest/icon/quads.jpg",
+        "image": "/files/quest/icon/T81.png",
         "acceptanceAndFinishingSource": "eft",
         "arenaLocations": [],
         "instantComplete": false,
@@ -8568,7 +8649,7 @@
         "traderId": "699f89c757994beece5cf7e1",
         "type": "Elimination",
         "location": "any",
-        "image": "/files/quest/icon/quads.jpg",
+        "image": "/files/quest/icon/597a0fad86f77426d464f995.jpg",
         "acceptanceAndFinishingSource": "eft",
         "arenaLocations": [],
         "instantComplete": false,
@@ -8852,7 +8933,7 @@
                             "_tpl": "6959ae1d8e4dae34b821a223"
                         }
                     ],
-                    "loyaltyLevel": 1,
+                    "loyaltyLevel": 3,
                     "target": "69b3028549e27c8fb628ae3c",
                     "traderId": "699f89c757994beece5cf7e1",
                     "type": "AssortmentUnlock",
@@ -8897,7 +8978,7 @@
         "traderId": "699f89c757994beece5cf7e1",
         "type": "Elimination",
         "location": "any",
-        "image": "/files/quest/icon/quads.jpg",
+        "image": "/files/quest/icon/66562aaaa636bd24a654f416.png",
         "acceptanceAndFinishingSource": "eft",
         "arenaLocations": [],
         "instantComplete": false,
@@ -9161,7 +9242,7 @@
         "traderId": "699f89c757994beece5cf7e1",
         "type": "Elimination",
         "location": "any",
-        "image": "/files/quest/icon/quads.jpg",
+        "image": "/files/quest/icon/5d77a10586f7745041358b41.jpg",
         "acceptanceAndFinishingSource": "eft",
         "arenaLocations": [],
         "instantComplete": false,
@@ -9459,7 +9540,7 @@
                             "_tpl": "69aa0e555c15e9d675eee897"
                         }
                     ],
-                    "loyaltyLevel": 1,
+                    "loyaltyLevel": 2,
                     "target": "69bf1f2bb45771ffde25e872",
                     "traderId": "699f89c757994beece5cf7e1",
                     "type": "AssortmentUnlock",
@@ -9480,7 +9561,7 @@
                             "_tpl": "69aa0ca9415e4bd496eee889"
                         }
                     ],
-                    "loyaltyLevel": 1,
+                    "loyaltyLevel": 2,
                     "target": "69bf1f42b1b0a5923b25e874",
                     "traderId": "699f89c757994beece5cf7e1",
                     "type": "AssortmentUnlock",
@@ -9603,7 +9684,7 @@
         "description": "6a88bb56d20c521b495fdd1c description",
         "failMessageText": "6a88bb56d20c521b495fdd1c failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d694cd886f77468c86a6adc.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -9853,7 +9934,7 @@
         "description": "6a88bea43b3532c4665fdd31 description",
         "failMessageText": "6a88bea43b3532c4665fdd31 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/63aae9481287ef0b827d0bef.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -10049,7 +10130,7 @@
         "description": "6a88c70078f258bb9f5fdd46 description",
         "failMessageText": "6a88c70078f258bb9f5fdd46 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5b47859886f7744d1b23c4f5.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -10300,7 +10381,7 @@
         "description": "6a8a03cb2e4720d85b974ec6 description",
         "failMessageText": "6a8a03cb2e4720d85b974ec6 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/59c26f2b86f7744a351903d3.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -10586,7 +10667,7 @@
         "description": "cf69bd42374cc077c19f246d description",
         "failMessageText": "cf69bd42374cc077c19f246d failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/6682a796c579ad50ad0fcc5d.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -10820,7 +10901,7 @@
         "description": "836f511186aff99c7ac3bb77 description",
         "failMessageText": "836f511186aff99c7ac3bb77 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/6682a79f3d914aa3b20e13cb.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -11054,7 +11135,7 @@
         "description": "bc6901eda9810b5f5f099de7 description",
         "failMessageText": "bc6901eda9810b5f5f099de7 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5a29221d86f77457303da9fa.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -11318,7 +11399,7 @@
         "description": "664f493e75b36a9b35ef4401 description",
         "failMessageText": "664f493e75b36a9b35ef4401 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/674db38667ab16aa9f06e0dc.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -11664,7 +11745,7 @@
         "description": "6a88c8730008b95d625fdd54 description",
         "failMessageText": "6a88c8730008b95d625fdd54 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5c1e35cf86f7743b6242fe05.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",

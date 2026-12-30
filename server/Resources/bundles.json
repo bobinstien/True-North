@@ -10,38 +10,9 @@
       "dependencyKeys": []
     },
 
-    {
-      "key": "thermals/nvg_fusion.bundle",
-      "dependencyKeys": [
-
-        "assets/commonassets/physics/physicsmaterials.bundle",
-        "shaders"
-      ]
-    },
-    {
-      "key": "thermals/pvs22.bundle",
-      "dependencyKeys": [
-
-        "assets/commonassets/physics/physicsmaterials.bundle",
-        "shaders",
-        "c11_shaders.bundle",
-
-        "assets/systems/effects/opticsight/opticsightsmasks.bundle"
-
-      ]
-    },
-
-    {
-      "key": "thermals/holosundnv.bundle",
-      "dependencyKeys": [
-
-        "assets/commonassets/physics/physicsmaterials.bundle",
-        "shaders",
-        "assets/systems/effects/nightvision.bundle",
-        "assets/systems/effects/nightvision/mask_nv_textures",
-        "cubemaps"
-      ]
-    },
+   
+  
+    
     {
       "key": "textures/chimera_tex.bundle",
       "dependencyKeys": [

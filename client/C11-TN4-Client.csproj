@@ -25,7 +25,8 @@
 
     <!-- Shared with the server: one version for both halves of the mod -->
     <VersionFile>$(MSBuildProjectDirectory)\..\server\version.txt</VersionFile>
-    <PluginGuid>com.c11.tn4client</PluginGuid>
+    <!-- Same ID as the server mod: ModGuid in server\ModMetadata.cs -->
+    <PluginGuid>com.c11.truenorth4</PluginGuid>
     <PluginName>C11-TN4-Client</PluginName>
   </PropertyGroup>
   <!-- Bundles are shipped by the server mod, not this plugin. -->

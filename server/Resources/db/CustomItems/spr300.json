@@ -631,7 +631,7 @@
         "shortName": "SPR300 Cheek",
         "description": "Come, weary traveler, and rest your little head" }
     },
-    "fleaPriceRoubles": 10000,
+    "fleaPriceRoubles": 13800,
     "handbookPriceRoubles": 11000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -998,7 +998,7 @@
         "Description": "An addon set of rails to mount anything your heart desires"
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 31900,
     "handbookPriceRoubles": 25500,
     "addtoBots": false,
     "addtoSpecialSlots": false,

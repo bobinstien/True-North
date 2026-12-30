@@ -1,32 +1,17 @@
 {
   "chances": {
-    "equipment": {
-      "FirstPrimaryWeapon": 15
-    },
     "weaponMods": {
       "mod_pistol_grip": 100,
-      "mod_magazine": 100,
-      "mod_reciever": 100,
       "mod_barrel": 100,
       "mod_gas_block": 100,
-      "mod_handguard": 100,
       "mod_stock_con": 100,
-      "mod_stock": 75,
-      "mod_sight_rear": 95,
-      "mod_muzzle": 25,
-      "mod_foregrip": 100,
-      "mod_scope_mount": 100,
-      "mod_scope": 25,
-      "mod_tactical": 25,
-      "mod_tactical_001": 25,
-      "mod_tactical_002": 25
+      "mod_scope_mount": 100
     }
   },
   "inventory": {
     "equipment": {
       "FirstPrimaryWeapon": {
-        "68b4b52f1a1ff2a6c49ac5be": 25,
-        "5ea03f7400685063ec28bfa8": 32
+        "68b4b52f1a1ff2a6c49ac5be": 3000
       }
     },
     "mods": {
@@ -79,10 +64,6 @@
       "690a228693b29bcfa1c3b919": {
         "mod_muzzle": [ "571a28e524597720b4066567" ]
       }
-    },
-    "Ammo": {
-      "Caliber556x45NATO": { "59e6920f86f77411d82aa167": 1 },
-      "Caliber762x25TT": { "573603562459776430731618": 1 }
     }
   }
 }

@@ -32,35 +32,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -120,35 +120,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 4000
       }
     ],
     "addtoSecureFilters": false,
@@ -208,35 +208,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -296,35 +296,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -384,35 +384,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -472,35 +472,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -560,35 +560,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,
@@ -648,35 +648,35 @@
     "staticLootContainers": [
       {
         "containerName": "LOOTCONTAINER_DEAD_SCAV",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_AIRDROP_COMMON_SUPPLY_CRATE",
-        "probability": 48
+        "probability": 144
       },
       {
         "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
-        "probability": 68
+        "probability": 204
       },
       {
         "containerName": "LOOTCONTAINER_COMMON_FUND_STASH",
-        "probability": 30
+        "probability": 90
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG",
-        "probability": 42
+        "probability": 126
       },
       {
         "containerName": "LOOTCONTAINER_DUFFLE_BAG_ADV",
-        "probability": 49
+        "probability": 147
       },
       {
         "containerName": "LOOTCONTAINER_GROUND_CACHE",
-        "probability": 38
+        "probability": 114
       },
       {
         "containerName": "LOOTCONTAINER_SAFE",
-        "probability": 30
+        "probability": 90
       }
     ],
     "addtoSecureFilters": false,

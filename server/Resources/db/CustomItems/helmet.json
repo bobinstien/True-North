@@ -264,9 +264,9 @@
       }
     },
 
-    "fleaPriceRoubles": 150900,
+    "fleaPriceRoubles": 91000,
 
-    "handbookPriceRoubles": 250000,
+    "handbookPriceRoubles": 70000,
 
 
     "addtoBots": false,
@@ -576,9 +576,9 @@
       }
     },
 
-    "fleaPriceRoubles": 250900,
+    "fleaPriceRoubles": 221000,
 
-    "handbookPriceRoubles": 350000,
+    "handbookPriceRoubles": 170000,
 
 
     "addtoBots": false,
@@ -886,9 +886,9 @@
       }
     },
 
-    "fleaPriceRoubles": 350900,
+    "fleaPriceRoubles": 351000,
 
-    "handbookPriceRoubles": 350000,
+    "handbookPriceRoubles": 270000,
 
 
     "addtoBots": false,
@@ -1196,9 +1196,9 @@
       }
     },
 
-    "fleaPriceRoubles": 450900,
+    "fleaPriceRoubles": 481000,
 
-    "handbookPriceRoubles": 450000,
+    "handbookPriceRoubles": 370000,
 
 
     "addtoBots": false,
@@ -1499,8 +1499,8 @@
         "description": "A Ground Branch issued Ops-Core FAST SF helmet in CADPAT TW camouflage, modified for use with night vision goggles and communication headsets. Provides level 3 ballistic protection for the top and back of the head."
       }
     },
-    "fleaPriceRoubles": 150900,
-    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 130000,
+    "handbookPriceRoubles": 100000,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
@@ -1796,8 +1796,8 @@
         "description": "A Ground Branch issued Ops-Core FAST SF helmet in Desert Night Camouflage (DNC), modified for use with night vision goggles and communication headsets. Provides level 3 ballistic protection for the top and back of the head."
       }
     },
-    "fleaPriceRoubles": 150900,
-    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 130000,
+    "handbookPriceRoubles": 100000,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
@@ -2093,8 +2093,8 @@
         "description": "A Ground Branch issued Ops-Core FAST SF helmet in Black Desert Night Camouflage (DNC Black), modified for use with night vision goggles and communication headsets. Provides level 3 ballistic protection for the top and back of the head."
       }
     },
-    "fleaPriceRoubles": 150900,
-    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 130000,
+    "handbookPriceRoubles": 100000,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
@@ -2390,8 +2390,8 @@
         "description": "A Ground Branch issued Ops-Core FAST SF helmet in MultiCam Alpine, modified for use with night vision goggles and communication headsets. Provides level 3 ballistic protection for the top and back of the head."
       }
     },
-    "fleaPriceRoubles": 150900,
-    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 130000,
+    "handbookPriceRoubles": 100000,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],
@@ -2687,8 +2687,8 @@
         "description": "A Ground Branch issued Ops-Core FAST SF helmet in MultiCam Black, modified for use with night vision goggles and communication headsets. Provides level 3 ballistic protection for the top and back of the head."
       }
     },
-    "fleaPriceRoubles": 150900,
-    "handbookPriceRoubles": 250000,
+    "fleaPriceRoubles": 169000,
+    "handbookPriceRoubles": 130000,
     "addtoBots": false,
     "addtoStaticLootContainers": false,
     "staticLootContainers": [],

@@ -37,7 +37,6 @@ namespace C11_TN4_Client
         internal static ConfigEntry<bool>             PodFlipSound;
         internal static ConfigEntry<bool>             DebugLogging;
         internal static ConfigEntry<KeyboardShortcut> CopyConfigKey;
-        internal static ConfigEntry<KeyboardShortcut> ScanMissingScriptsKey;
 
         // ── AMP arms preview editor ───────────────────────────────────────────
    
@@ -59,9 +58,7 @@ namespace C11_TN4_Client
 
         // ── Weapon forearm correction ─────────────────────────────────────────
         internal static HashSet<string>    MagRotatorTemplateIds = new HashSet<string>();
-        public static ConfigEntry<Vector3> MagCheckMarkerOffset;
-        public static ConfigEntry<bool>    MagCheckDriveIkMarker;
-        internal static ConfigEntry<float> ForearmBlendSpeed;
+        internal static ConfigEntry<float> ForearmBlendTime;
 
         private void Awake()
         {
@@ -99,20 +96,9 @@ namespace C11_TN4_Client
                     null,
                     new ConfigurationManagerAttributes { IsAdvanced = true }));
 
-            MagCheckMarkerOffset = Config.Bind("Mag Check", "Marker Offset",
-                new Vector3(0f, 0.03f, 0f),
-                "Local-space shift applied to the left-hand IK marker while the mag is out.");
-
-            MagCheckDriveIkMarker = Config.Bind("Mag Check", "Drive IK Marker", false,
-                "Also offset weapon_L_IK_marker. Leave off until the hand marker alone is tuned.");
-            ForearmBlendSpeed = Config.Bind("Weapon", "Forearm Blend Speed", 90f,
-                new ConfigDescription("Degrees/sec blend between mag and no-mag forearm poses.",
-                    new AcceptableValueRange<float>(10f, 360f),
-                    new ConfigurationManagerAttributes { IsAdvanced = true }));
-            ScanMissingScriptsKey = Config.Bind("Diagnostics", "Scan For Missing Scripts",
-                new KeyboardShortcut(KeyCode.F8),
-                new ConfigDescription("Dumps every GameObject with an unresolved script component.",
-                    null,
+            ForearmBlendTime = Config.Bind("Weapon", "Forearm Blend Time", 0.2f,
+                new ConfigDescription("Seconds to blend between the mag and no-mag forearm poses.",
+                    new AcceptableValueRange<float>(0.01f, 1f),
                     new ConfigurationManagerAttributes { IsAdvanced = true }));
 
             // ── AMP arms preview editor ───────────────────────────────────────

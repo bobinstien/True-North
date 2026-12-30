@@ -122,13 +122,8 @@ namespace C11_TN4_Client.amp_arms
             }
 
             Transform modEquip = FindChildContaining(transform, equipBone);
-            if (modEquip != null && _equipTuner == null)
-            {
-                _equipTuner = modEquip.GetComponent<HelmetSlotTuner>();
-                if (_equipTuner == null) _equipTuner = modEquip.gameObject.AddComponent<HelmetSlotTuner>();
-                _equipTuner.Init(Config, equipMode);
-            }
-            else if (modEquip == null)
+            if (modEquip != null) Tune(ref _equipTuner, modEquip, equipMode);
+            else
             {
                 C11Plugin.DebugLog($"[HelmetMountManager] {equipBone} not found under {gameObject.name}");
             }
@@ -137,16 +132,22 @@ namespace C11_TN4_Client.amp_arms
             if (modArms == null && Config.HasUnityArms)
                 modArms = FindChildContaining(transform, "mod_amps");
 
-            if (modArms != null && _armsTuner == null)
-            {
-                _armsTuner = modArms.GetComponent<HelmetSlotTuner>();
-                if (_armsTuner == null) _armsTuner = modArms.gameObject.AddComponent<HelmetSlotTuner>();
-                _armsTuner.Init(Config, armsMode);
-            }
-            else if (modArms == null)
+            if (modArms != null) Tune(ref _armsTuner, modArms, armsMode);
+            else
             {
                 C11Plugin.DebugLog($"[HelmetMountManager] arms bone not found under {gameObject.name}");
             }
+        }
+
+        /// <summary>Puts a tuner on the bone, or gives the one there the new mount's position after a swap.</summary>
+        private void Tune(ref HelmetSlotTuner tuner, Transform bone, MountMode mode)
+        {
+            if (tuner != null && tuner.transform == bone && tuner.Mode == mode) return;
+
+            if (tuner != null && tuner.transform != bone) Destroy(tuner);
+            tuner = bone.GetComponent<HelmetSlotTuner>();
+            if (tuner == null) tuner = bone.gameObject.AddComponent<HelmetSlotTuner>();
+            tuner.Init(Config, mode);
         }
 
         private void RemoveTuners()

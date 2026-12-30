@@ -557,7 +557,7 @@
         "description": "Its a big piston but not Cummins big"
       }
     },
-    "fleaPriceRoubles": 4500,
+    "fleaPriceRoubles": 6900,
     "handbookPriceRoubles": 5500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -769,7 +769,7 @@
         "Description": "Redder than the Red Army"
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 31900,
     "handbookPriceRoubles": 25500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -831,7 +831,7 @@
         "Description": "Why not slap a stock worth close to half the price of the rifle on?"
       }
     },
-    "fleaPriceRoubles": 45000,
+    "fleaPriceRoubles": 56900,
     "handbookPriceRoubles": 45500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -988,8 +988,8 @@
         "Description": "The pin fell out, oh no."
       }
     },
-    "fleaPriceRoubles": 45000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 5252,
+    "handbookPriceRoubles": 4200,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

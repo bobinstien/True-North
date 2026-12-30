@@ -16,7 +16,8 @@
                     "FireMode": {
                         "FireMode": "single"
                     },
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -94,7 +95,8 @@
                     "FireMode": {
                         "FireMode": "single"
                     },
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -166,7 +168,8 @@
                     "FireMode": {
                         "FireMode": "single"
                     },
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -239,6 +242,7 @@
                         "FireMode": "single"
                     },
                     "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0,
                     "Foldable": {
                         "Folded": false
                     }
@@ -300,7 +304,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -311,7 +316,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -322,7 +328,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -333,7 +340,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -344,7 +352,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -355,7 +364,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -366,7 +376,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -377,7 +388,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -388,7 +400,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -399,7 +412,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -410,7 +424,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -421,7 +436,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -432,7 +448,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -443,7 +460,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -454,7 +472,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -465,7 +484,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -476,7 +496,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -487,7 +508,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -498,7 +520,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -509,7 +532,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -520,7 +544,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -531,7 +556,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -542,7 +568,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -553,7 +580,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -564,7 +592,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -575,7 +604,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -586,7 +616,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -597,7 +628,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -608,7 +640,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -619,7 +652,8 @@
                 "upd": {
                     "StackObjectsCount": 1,
                     "UnlimitedCount": false,
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -630,7 +664,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -641,7 +676,8 @@
                 "upd": {
                     "StackObjectsCount": 99,
                     "UnlimitedCount": true,
-                    "BuyRestrictionMax": 0
+                    "BuyRestrictionMax": 3,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -659,7 +695,8 @@
                     "FireMode": {
                         "FireMode": "single"
                     },
-                    "BuyRestrictionMax": 1
+                    "BuyRestrictionMax": 1,
+                    "BuyRestrictionCurrent": 0
                 }
             },
             {
@@ -697,7 +734,7 @@
             "698e659765ed5353a0e368fa": [
                 [
                     {
-                        "count": 1500,
+                        "count": 2390,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -705,7 +742,7 @@
             "698e659765ed5353a0e368ff": [
                 [
                     {
-                        "count": 150,
+                        "count": 740,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -773,7 +810,7 @@
             "bf75777ba0bfb70fe27d6bfb": [
                 [
                     {
-                        "count": 10,
+                        "count": 11,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -789,7 +826,7 @@
             "61d4d360f09c697bce380271": [
                 [
                     {
-                        "count": 75,
+                        "count": 90,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -837,7 +874,7 @@
             "4f7ca53c43096a9d80637950": [
                 [
                     {
-                        "count": 125,
+                        "count": 135,
                         "_tpl": "569668774bdc2da2298b4568"
                     }
                 ]
@@ -885,7 +922,7 @@
             "5ac537b219a96922d52b6e30": [
                 [
                     {
-                        "count": 37500,
+                        "count": 325,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -957,7 +994,7 @@
             "2dd0773d6779b34b39e25acf": [
                 [
                     {
-                        "count": 400,
+                        "count": 115,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -965,7 +1002,7 @@
             "ac6840b004ba23bf12e6efa6": [
                 [
                     {
-                        "count": 400,
+                        "count": 115,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -973,7 +1010,7 @@
             "472562a4454a5260fc39db62": [
                 [
                     {
-                        "count": 400,
+                        "count": 445,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
@@ -997,17 +1034,17 @@
             "919a110fee1baa4cf8036976": [
                 [
                     {
-                        "count": 180,
+                        "count": 235,
                         "_tpl": "5696686a4bdc2da3298b456a"
                     }
                 ]
             ]
         },
         "loyal_level_items": {
-            "693b0bac9ced2ab5fcda59bd": 1,
-            "698e659765ed5353a0e368ff": 1,
-            "698e659765ed5353a0e368fa": 3,
-            "6a3ebd52b7646595bcf50fa7": 2,
+            "693b0bac9ced2ab5fcda59bd": 2,
+            "698e659765ed5353a0e368ff": 3,
+            "698e659765ed5353a0e368fa": 4,
+            "6a3ebd52b7646595bcf50fa7": 4,
             "6d6f7f1411ca1a3d6c8dcf29": 2,
             "5e345507a1b37f4e89b96ff8": 2,
             "35a51cdca690cb3b74a6266a": 2,
@@ -1035,9 +1072,9 @@
             "2e7dd3a0a0d8368e4642e8fa": 4,
             "1a2207b57e9d989fdbac9b8b": 4,
             "4d6bf56d2b2e8496c437dc4c": 1,
-            "2dd0773d6779b34b39e25acf": 1,
-            "ac6840b004ba23bf12e6efa6": 1,
-            "472562a4454a5260fc39db62": 1,
+            "2dd0773d6779b34b39e25acf": 2,
+            "ac6840b004ba23bf12e6efa6": 2,
+            "472562a4454a5260fc39db62": 2,
             "1f96f16649ae5f633c4da699": 2,
             "c6b8da89e312af6bbe37fbcf": 2,
             "919a110fee1baa4cf8036976": 1

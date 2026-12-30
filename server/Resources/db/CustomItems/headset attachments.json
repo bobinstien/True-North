@@ -48,7 +48,7 @@
         "description": "ARC Rail mounted arms for holding hearing protection and communication headsets."
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 27500,
     "handbookPriceRoubles": 25000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -159,7 +159,7 @@
         "description": "ARC Rail mounted arms for holding hearing protection and communication headsets."
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 27500,
     "handbookPriceRoubles": 25000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -276,7 +276,7 @@
         "description": "ARC Rail mounted arms for holding hearing protection and communication headsets."
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 27500,
     "handbookPriceRoubles": 25000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -387,7 +387,7 @@
         "description": "ARC Rail mounted arms for holding hearing protection and communication headsets."
       }
     },
-    "fleaPriceRoubles": 25000,
+    "fleaPriceRoubles": 27500,
     "handbookPriceRoubles": 25000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -494,7 +494,7 @@
         "description": "Team Wendy MLOK adapter for mounting AMP Arms"
       }
     },
-    "fleaPriceRoubles": 5000,
+    "fleaPriceRoubles": 5500,
     "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -623,8 +623,8 @@
         "description": "RAC Link Gen 1 adapter for mounting communication headsets to Ops-Core Amp Arms, made out of Tegris."
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 16800,
+    "handbookPriceRoubles": 13500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -738,8 +738,8 @@
         "description": "3m peltor adapter for mounting communication headsets to pic rails on FAST helmets"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 16800,
+    "handbookPriceRoubles": 13500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -883,8 +883,8 @@
         "description": "3m peltor Headband for mounting communication headsets to your freakin head"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 19500,
+    "handbookPriceRoubles": 15000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoInventorySlots": [
@@ -975,8 +975,8 @@
         "description": "3m peltor Rubber Headset Cover for protecting your freakin head"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 5040,
+    "handbookPriceRoubles": 4280,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1035,8 +1035,8 @@
         "description": "Sordin Camo Headset Cover for protecting your freakin head"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 6160,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1095,8 +1095,8 @@
         "description": "Sordin Camo Headset Cover for protecting your freakin head"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 6160,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1155,8 +1155,8 @@
         "description": "Sordin Camo Headset Cover for protecting your freakin head"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 35000,
+    "fleaPriceRoubles": 6160,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

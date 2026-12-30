@@ -1,13 +1,6 @@
 ﻿{
   "chances": {
-    "equipment": {
-      "TacticalVest": 100,
-      "Holster": 50,
-      "Headwear": 50
-    },
     "equipmentMods": {
-      "back_plate": 100,
-      "front_plate": 100,
       "Left_side_plate": 100,
       "Right_side_plate": 100,
       "mod_nvg": 25,
@@ -19,12 +12,9 @@
     },
     "weaponMods": {
       "mod_barrel": 100,
-      "mod_muzzle": 100,
       "mod_reciever": 100,
       "mod_sight_front_000": 100,
-      "mod_scope": 100,
-      "mod_sight_rear_000": 100,
-      "mod_magazine": 100
+      "mod_sight_rear_000": 100
 
     }
   },

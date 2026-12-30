@@ -368,8 +368,8 @@
         "description": "Standard 8-round .22LR magazine for the Henry AR-7."
       }
     },
-    "fleaPriceRoubles": 1700,
-    "handbookPriceRoubles": 1350,
+    "fleaPriceRoubles": 1200,
+    "handbookPriceRoubles": 1020,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -458,8 +458,8 @@
         "description": "Extended 15-round .22LR magazine for the Henry AR-7."
       }
     },
-    "fleaPriceRoubles": 1700,
-    "handbookPriceRoubles": 1350,
+    "fleaPriceRoubles": 1200,
+    "handbookPriceRoubles": 1020,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -527,7 +527,7 @@
         "description": "The standard 16-inch .22LR barrel that ships with the Henry AR-7. Stainless steel with a black oxide finish. Nothing exotic, does the job."
       }
     },
-    "fleaPriceRoubles": 5500,
+    "fleaPriceRoubles": 5252,
     "handbookPriceRoubles": 4200,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -583,8 +583,8 @@
         "description": "Standard rear charging handle for the Henry AR-7. Small serrated tab seated at the back of the receiver."
       }
     },
-    "fleaPriceRoubles": 800,
-    "handbookPriceRoubles": 600,
+    "fleaPriceRoubles": 600,
+    "handbookPriceRoubles": 510,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -641,8 +641,8 @@
         "description": "The signature hollow ABS plastic stock of the Henry AR-7. Stores the receiver and barrel inside when folded. Lightweight but not known for rigidity."
       }
     },
-    "fleaPriceRoubles": 2200,
-    "handbookPriceRoubles": 1800,
+    "fleaPriceRoubles": 1800,
+    "handbookPriceRoubles": 1530,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -706,8 +706,8 @@
         "description": "Lightweight fluted 16-inch .22LR barrel with an aluminum heat shroud. Marginally better handling than the stock barrel, runs cooler."
       }
     },
-    "fleaPriceRoubles": 9500,
-    "handbookPriceRoubles": 7500,
+    "fleaPriceRoubles": 8254,
+    "handbookPriceRoubles": 7010,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -773,8 +773,8 @@
         "description": "A purpose-built integrally suppressed 16-inch .22LR barrel for the AR-7. The baffle stack is built into an oversized aluminum sleeve — no external can needed. Subsonic ammo strongly recommended."
       }
     },
-    "fleaPriceRoubles": 28000,
-    "handbookPriceRoubles": 22000,
+    "fleaPriceRoubles": 24012,
+    "handbookPriceRoubles": 20410,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -838,8 +838,8 @@
         "description": "An 8-inch .22LR barrel from the Charter Arms Explorer II pistol. Directly compatible with the AR-7 receiver thanks to the shared Armalite-licensed design. Significant velocity loss, but the platform becomes extremely compact."
       }
     },
-    "fleaPriceRoubles": 9500,
-    "handbookPriceRoubles": 7200,
+    "fleaPriceRoubles": 7504,
+    "handbookPriceRoubles": 6380,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -903,8 +903,8 @@
         "description": "A 6-inch .22LR barrel from the Charter Arms Explorer II pistol. Shares the same receiver spec as the AR-7. Extremely light and handy at the cost of effective range and muzzle velocity. A curiosity more than a serious upgrade."
       }
     },
-    "fleaPriceRoubles": 8000,
-    "handbookPriceRoubles": 6000,
+    "fleaPriceRoubles": 5703,
+    "handbookPriceRoubles": 4840,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1042,8 +1042,8 @@
         "description": "Haga Defense buffer tube and pistol grip adapter for the AR-7. Replaces the factory folding stock, accepting mil-spec AR pistol grips. Dramatically improves ergonomics and opens the platform to AR-pattern grip options."
       }
     },
-    "fleaPriceRoubles": 14000,
-    "handbookPriceRoubles": 11000,
+    "fleaPriceRoubles": 12756,
+    "handbookPriceRoubles": 10840,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1171,8 +1171,8 @@
         "description": "Haga Defense Picatinny rail and pistol grip adapter for the AR-7. Replaces the factory stock, adding a full-length top rail for mounting optics and accessories at the rear of the receiver, plus an AR-pattern pistol grip socket. Less ergonomic than the buffer tube variant but more mounting flexibility."
       }
     },
-    "fleaPriceRoubles": 16000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 14257,
+    "handbookPriceRoubles": 12120,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

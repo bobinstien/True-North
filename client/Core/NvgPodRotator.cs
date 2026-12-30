@@ -25,6 +25,7 @@ namespace C11_TN4_Client.Core
         private bool  _leftOverride;
         private bool  _rightOverride;
 
+        private bool _worn;              // these are the local player's goggles
         private bool _wasFullyStowed;
         private bool _wasLeftStowed;
         private bool _wasRightStowed;
@@ -137,6 +138,7 @@ namespace C11_TN4_Client.Core
         public void OnMountStateChanged(bool isOn, bool initial)
         {
             if (!IsLocalPlayerNVG()) return;
+            _worn = true;
 
             EnsureNightVisionCached();
 
@@ -169,14 +171,16 @@ namespace C11_TN4_Client.Core
             bool  mountDeployed = mountProgress > 0.05f;
 
             bool isLocal = IsLocalPlayerNVG();
-            if (isLocal) ActiveProfile = _profile;
+            if (isLocal) { _worn = true; ActiveProfile = _profile; }
 
             if (isLocal && mountDeployed)
             {
                 if (C11Plugin.BothPodsFoldKey.Value.IsDown())
                 {
-                    TogglePod(ref _leftOverride,  ref _manualTargetTLeft,  ref _manualTLeft);
-                    TogglePod(ref _rightOverride, ref _manualTargetTRight, ref _manualTRight);
+                    // Up together unless both already are, so one flipped pod doesn't swap with the other
+                    bool fold = !(_leftOverride && _rightOverride);
+                    SetPod(fold, ref _leftOverride,  ref _manualTargetTLeft,  ref _manualTLeft);
+                    SetPod(fold, ref _rightOverride, ref _manualTargetTRight, ref _manualTRight);
                     PlayPodFlipFeedback();
                 }
                 else if (C11Plugin.LeftPodFoldKey.Value.IsDown())
@@ -264,9 +268,20 @@ namespace C11_TN4_Client.Core
             }
         }
 
-        private void OnDestroy()
+        // Taken off. Models are pooled, so they are switched off more often than destroyed.
+        private void OnDisable() => LetGo();
+
+        private void OnDestroy() => LetGo();
+
+        /// <summary>Leaves nothing behind for the next goggles: our mask would otherwise be drawn on those too.</summary>
+        private void LetGo()
         {
-            if (ActiveProfile == _profile) { ActiveProfile = null; StowedPod = PodSide.None; }
+            if (!_worn) return;
+            _worn           = false;
+            ActiveProfile   = null;
+            StowedPod       = PodSide.None;
+            ActiveMask      = null;
+            ManagedInstance = null;
         }
 
         // ── Reflection helper ─────────────────────────────────────────────────
@@ -532,9 +547,15 @@ namespace C11_TN4_Client.Core
 
         private static void TogglePod(ref bool isOverride, ref float targetT, ref float currentT)
         {
-            isOverride = !isOverride;
-            targetT    = isOverride ? 0f : 1f;
-            if (!isOverride) currentT = 0f;
+            SetPod(!isOverride, ref isOverride, ref targetT, ref currentT);
+        }
+
+        private static void SetPod(bool fold, ref bool isOverride, ref float targetT, ref float currentT)
+        {
+            if (isOverride == fold) return;
+            isOverride = fold;
+            targetT    = fold ? 0f : 1f;
+            if (!fold) currentT = 0f;
         }
 
         private static float Animate(ref float currentT, ref float targetT, bool isOverride, float mountT)

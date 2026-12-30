@@ -1,25 +1,16 @@
 ﻿{
   "chances": {
     "equipment": {
-      "Headwear": 100,
-      "FirstPrimaryWeapon": 100,
-      "Holster": 100
+      "Headwear": 100
     },
     "weaponMods": {
-      "mod_pistol_grip": 100,
-      "mod_magazine": 100,
       "mod_reciever": 100,
       "mod_barrel": 100,
-      "mod_muzzle": 100,
       "mod_gas_block": 100,
       "mod_handguard": 100,
       "mod_foregrip_000": 100,
-      "mod_scope": 100,
       "mod_scope_003": 100,
-      "mod_stock": 100,
-      "mod_stock_p": 100,
-      "mod_sight_rear": 100,
-      "mod_sight_front": 100
+      "mod_stock_p": 100
 
     },
     "equipmentMods": {

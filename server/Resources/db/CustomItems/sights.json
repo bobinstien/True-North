@@ -53,8 +53,8 @@
         "description": "micro"
       }
     },
-    "fleaPriceRoubles": 45000,
-    "handbookPriceRoubles": 42500,
+    "fleaPriceRoubles": 22512,
+    "handbookPriceRoubles": 19000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -172,8 +172,8 @@
         "description": "vzor4"
       }
     },
-    "fleaPriceRoubles": 75000,
-    "handbookPriceRoubles": 62500,
+    "fleaPriceRoubles": 52528,
+    "handbookPriceRoubles": 44660,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

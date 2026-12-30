@@ -46,10 +46,10 @@ namespace C11_TN4_Client.amp_arms
                 raclinkPos:  new Vector3(0f, -0.01877934f, -0.004694836f), raclinkEul:  new Vector3(-90.67606f, 0f, 0f),
                 order: order); order -= 10;
 
-            // EXFIL Black
+            // EXFIL Black: the same shell as Coyote, so the same positions
             RegisterHelmet("5e00c1ad86f774747333222c", "EXFIL Black",
-                ampPos:       new Vector3(0f, 0.007136149f, 0.015f),  ampEul:       new Vector3(-112.7887f, 0f, 0f),
-                unityAmpsPos: Vector3.zero,                           unityAmpsEul: Vector3.zero,
+                ampPos:       new Vector3(0f, 0.04f, -0.0507277f),        ampEul:       new Vector3(-109.4084f, 0f, 0f),
+                unityAmpsPos: new Vector3(0f, 0.03286385f, 0.004694836f), unityAmpsEul: new Vector3(-65.9155f, 0f, 0f),
                 hasUnityArms: true,
                 order: order); order -= 10;
 

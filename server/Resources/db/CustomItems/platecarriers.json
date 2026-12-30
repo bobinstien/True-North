@@ -12,13 +12,13 @@
       "Durability": 65,
       "MaxDurability": 65,
       "Ergonomics": -2,
-      "SpeedPenaltyPercent": -2,
-      "MousePenalty": -1,
-      "WeaponErgonomicPenalty": 0,
+      "speedPenaltyPercent": -2,
+      "mousePenalty": -1,
+      "weaponErgonomicPenalty": 0,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "BluntThroughput": 0.2,
-      "ArmorZone": [],
+      "armorZone": [],
       "Indestructibility": 0.9,
       "Prefab": {
         "path": "platecarriers/119tropic.bundle",
@@ -277,9 +277,9 @@
       "Weight": 3.85,
       "Height": 3,
       "Width": 4,
-      "SpeedPenaltyPercent": -2,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 0,
+      "speedPenaltyPercent": -2,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": 0,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -290,7 +290,7 @@
       "ConflictingItems":[
 
       ],
-      "ArmorZone": [],
+      "armorZone": [],
       "RigLayoutName": "FCPC-RIGLAYOUT",
       "Prefab": {
         "path": "platecarriers/fcpcaor2.bundle",
@@ -772,9 +772,9 @@
       "Weight": 1.5,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -786,7 +786,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/slickstermc.bundle",
         "rcid": ""
@@ -889,7 +889,7 @@
         "Description": "Loyal to the Mission "
       }
     },
-    "fleaPriceRoubles": 55000,
+    "fleaPriceRoubles": 81200,
     "handbookPriceRoubles": 65000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
@@ -924,9 +924,9 @@
       "Weight": 2.0,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 1,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -1,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -938,7 +938,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "RigLayoutName": "SLICKSTER-RIGLAYOUT",
 
       "Prefab": {
@@ -1163,7 +1163,7 @@
         "Description": "Loyal to the Mission "
       }
     },
-    "fleaPriceRoubles": 65000,
+    "fleaPriceRoubles": 93800,
     "handbookPriceRoubles": 75000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
@@ -1199,9 +1199,9 @@
       "Weight": 2.85,
       "Height": 3,
       "Width": 4,
-      "SpeedPenaltyPercent": -1,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 0,
+      "speedPenaltyPercent": -1,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": 0,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -1212,7 +1212,7 @@
       "ConflictingItems":[
 
       ],
-      "ArmorZone": [],
+      "armorZone": [],
       "RigLayoutName": "FCPC-LITE-RIGLAYOUT",
       "Prefab": {
         "path": "platecarriers/fcpc-lite.bundle",

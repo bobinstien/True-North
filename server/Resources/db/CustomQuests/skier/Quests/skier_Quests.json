@@ -121,7 +121,7 @@
         "description": "e51ad7c781e62f43f1cf852b description",
         "failMessageText": "e51ad7c781e62f43f1cf852b failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/59c2729d86f77459c105de4d.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "5704e554d2720bac5b8b456e",
@@ -511,7 +511,7 @@
         "description": "b001b128438cdd95a31948a7 description",
         "failMessageText": "b001b128438cdd95a31948a7 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/61ab40a7edd0787ea26a69a6.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "5704e4dad2720bb55b8b4567",
@@ -568,6 +568,42 @@
                             "upd": {
                                 "StackObjectsCount": 1
                             }
+                        },
+                        {
+                            "_id": "f9f4c7dc7f4acede48b73821",
+                            "_tpl": "697238de1644c6baa9c3932a",
+                            "parentId": "bf2faf2fea85f8126f304be9",
+                            "slotId": "mod_handguard"
+                        },
+                        {
+                            "_id": "f3196ff2f5782cf707fdb9c9",
+                            "_tpl": "6920f942d3ac2f0d40e5acda",
+                            "parentId": "bf2faf2fea85f8126f304be9",
+                            "slotId": "mod_reciever"
+                        },
+                        {
+                            "_id": "d2ddd224fe5f66768e43a0d1",
+                            "_tpl": "69723adba548ea7d12c39330",
+                            "parentId": "f3196ff2f5782cf707fdb9c9",
+                            "slotId": "mod_mount_001"
+                        },
+                        {
+                            "_id": "ae115a20a3391f67826b6bff",
+                            "_tpl": "6920fc2ed6d85697b6c81987",
+                            "parentId": "d2ddd224fe5f66768e43a0d1",
+                            "slotId": "mod_rear_sight"
+                        },
+                        {
+                            "_id": "0ec1877035f7b5d9e8f6c88e",
+                            "_tpl": "6920fc9bde9ac414d66cb930",
+                            "parentId": "bf2faf2fea85f8126f304be9",
+                            "slotId": "mod_stock"
+                        },
+                        {
+                            "_id": "157e1416e02c0f7c819d335f",
+                            "_tpl": "59d6272486f77466146386ff",
+                            "parentId": "bf2faf2fea85f8126f304be9",
+                            "slotId": "mod_magazine"
                         }
                     ],
                     "loyaltyLevel": 3,

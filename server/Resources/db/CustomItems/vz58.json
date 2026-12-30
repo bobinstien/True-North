@@ -773,7 +773,7 @@
         "Description": "vzupperhg"
       }
     },
-    "fleaPriceRoubles": 4500,
+    "fleaPriceRoubles": 6900,
     "handbookPriceRoubles": 5500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -986,7 +986,7 @@
         "Description": "vzupperhgshort"
       }
     },
-    "fleaPriceRoubles": 4500,
+    "fleaPriceRoubles": 6900,
     "handbookPriceRoubles": 5500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1239,8 +1239,8 @@
         "Description": "vzmetalstock"
       }
     },
-    "fleaPriceRoubles": 9500,
-    "handbookPriceRoubles": 8000,
+    "fleaPriceRoubles": 6753,
+    "handbookPriceRoubles": 5740,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1366,7 +1366,7 @@
         "Description": "vzwoodpg"
       }
     },
-    "fleaPriceRoubles": 6000,
+    "fleaPriceRoubles": 8100,
     "handbookPriceRoubles": 6500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1458,8 +1458,8 @@
         "Description": "vz30mag"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 4502,
+    "handbookPriceRoubles": 3700,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -2127,8 +2127,8 @@
         "Description": "VZ58foldingstockadapter"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3752,
+    "handbookPriceRoubles": 3000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

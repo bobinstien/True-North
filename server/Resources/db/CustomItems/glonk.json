@@ -97,8 +97,8 @@
         "description": "long"
       }
     },
-    "fleaPriceRoubles": 35000,
-    "handbookPriceRoubles": 42500,
+    "fleaPriceRoubles": 20260,
+    "handbookPriceRoubles": 17220,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -180,8 +180,8 @@
         "description": "glock34regb"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 22500,
+    "fleaPriceRoubles": 11256,
+    "handbookPriceRoubles": 9570,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -289,8 +289,8 @@
         "description": "glock34tb"
       }
     },
-    "fleaPriceRoubles": 29000,
-    "handbookPriceRoubles": 29500,
+    "fleaPriceRoubles": 12756,
+    "handbookPriceRoubles": 10840,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -462,8 +462,8 @@
         "description": "aa"
       }
     },
-    "fleaPriceRoubles": 75000,
-    "handbookPriceRoubles": 55000,
+    "fleaPriceRoubles": 37520,
+    "handbookPriceRoubles": 31900,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -544,8 +544,8 @@
         "description": "aabarrel"
       }
     },
-    "fleaPriceRoubles": 40000,
-    "handbookPriceRoubles": 32500,
+    "fleaPriceRoubles": 14257,
+    "handbookPriceRoubles": 12120,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -692,8 +692,8 @@
         "description": "AAFrontSight"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 2851,
+    "handbookPriceRoubles": 2420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -755,8 +755,8 @@
         "description": "AARSight"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 2851,
+    "handbookPriceRoubles": 2420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,
@@ -847,8 +847,8 @@
         "description": "it long"
       }
     },
-    "fleaPriceRoubles": 11000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3752,
+    "handbookPriceRoubles": 3190,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": true,

@@ -72,8 +72,8 @@
       "heal_price_coef": 0,
       "insurance_price_coef": 0,
       "minLevel": 15,
-      "minSalesSum": 5500,
-      "minStanding": 0.15,
+      "minSalesSum": 5600,
+      "minStanding": 0.2,
       "repair_price_coef": 0
     },
     {
@@ -82,8 +82,8 @@
       "heal_price_coef": 0,
       "insurance_price_coef": 0,
       "minLevel": 25,
-      "minSalesSum": 9500,
-      "minStanding": 0.30,
+      "minSalesSum": 12000,
+      "minStanding": 0.35,
       "repair_price_coef": 0
     },
     {
@@ -92,8 +92,8 @@
       "heal_price_coef": 0,
       "insurance_price_coef": 0,
       "minLevel": 35,
-      "minSalesSum": 12500,
-      "minStanding": 0.50,
+      "minSalesSum": 18500,
+      "minStanding": 0.6,
       "repair_price_coef": 0
     }
   ],

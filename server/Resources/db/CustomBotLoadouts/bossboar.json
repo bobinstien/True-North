@@ -1,19 +1,9 @@
 ﻿{
   "chances": {
-    "equipment": {
-      "FirstPrimaryWeapon": 100
-    },
     "weaponMods": {
       "mod_gas_block": 100,
-      "mod_handguard": 100,
       "mod_handguard_000": 100,
-      "mod_muzzle": 100,
-      "mod_reciever": 100,
-      "mod_stock": 100,
-      "mod_pistol_grip": 100,
-      "mod_bipod": 100,
-      "mod_sight_front": 100,
-      "mod_magazine": 100
+      "mod_pistol_grip": 100
     }
   },
   "inventory": {
@@ -60,7 +50,7 @@
         ]
       }
     },
-    "ammo": {
+    "Ammo": {
       "Caliber762x39": {
         "59e0d99486f7744a32234762": 1500
       }

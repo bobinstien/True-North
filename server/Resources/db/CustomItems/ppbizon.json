@@ -278,8 +278,8 @@
         "description": "A drum mag pp 19"
       }
     },
-    "fleaPriceRoubles": 75000,
-    "handbookPriceRoubles": 68000,
+    "fleaPriceRoubles": 58500,
+    "handbookPriceRoubles": 45000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -579,8 +579,8 @@
         "description": "A heavy drum"
       }
     },
-    "fleaPriceRoubles": 150000,
-    "handbookPriceRoubles": 125000,
+    "fleaPriceRoubles": 45500,
+    "handbookPriceRoubles": 35000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,

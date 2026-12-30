@@ -180,8 +180,8 @@
         "description": "spray n pray"
       }
     },
-    "fleaPriceRoubles": 165000,
-    "handbookPriceRoubles": 175000,
+    "fleaPriceRoubles": 97500,
+    "handbookPriceRoubles": 75000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -261,8 +261,8 @@
         "description": "am180 wire stock"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 19500,
+    "fleaPriceRoubles": 6753,
+    "handbookPriceRoubles": 5740,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -328,8 +328,8 @@
         "description": "american180fixedstock"
       }
     },
-    "fleaPriceRoubles": 11400,
-    "handbookPriceRoubles": 11500,
+    "fleaPriceRoubles": 5703,
+    "handbookPriceRoubles": 4840,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -391,8 +391,8 @@
         "description": "american180hhandguard"
       }
     },
-    "fleaPriceRoubles": 11900,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3451,
+    "handbookPriceRoubles": 2930,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -455,8 +455,8 @@
         "description": "american180hsandguard"
       }
     },
-    "fleaPriceRoubles": 19000,
-    "handbookPriceRoubles": 25000,
+    "fleaPriceRoubles": 3451,
+    "handbookPriceRoubles": 2930,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -579,8 +579,8 @@
         "description": "american180Picatinny"
       }
     },
-    "fleaPriceRoubles": 8500,
-    "handbookPriceRoubles": 5500,
+    "fleaPriceRoubles": 2851,
+    "handbookPriceRoubles": 2420,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoStaticLootContainers": true,
@@ -643,8 +643,8 @@
         "description": "A standard american180 sight"
       }
     },
-    "fleaPriceRoubles": 5500,
-    "handbookPriceRoubles": 6500,
+    "fleaPriceRoubles": 1800,
+    "handbookPriceRoubles": 1500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -707,8 +707,8 @@
         "Description": "A standard famerican180 sight"
       }
     },
-    "fleaPriceRoubles": 5500,
-    "handbookPriceRoubles": 6500,
+    "fleaPriceRoubles": 1800,
+    "handbookPriceRoubles": 1500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -814,8 +814,8 @@
         "Description": "long barrel threaded"
       }
     },
-    "fleaPriceRoubles": 25000,
-    "handbookPriceRoubles": 25500,
+    "fleaPriceRoubles": 11256,
+    "handbookPriceRoubles": 9570,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -955,8 +955,8 @@
         "Description": "short barrel threaded"
       }
     },
-    "fleaPriceRoubles": 35000,
-    "handbookPriceRoubles": 35500,
+    "fleaPriceRoubles": 15758,
+    "handbookPriceRoubles": 13400,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1052,8 +1052,8 @@
         "description": "bang"
       }
     },
-    "fleaPriceRoubles": 53500,
-    "handbookPriceRoubles": 52500,
+    "fleaPriceRoubles": 17259,
+    "handbookPriceRoubles": 14670,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1149,8 +1149,8 @@
         "description": "bang"
       }
     },
-    "fleaPriceRoubles": 73500,
-    "handbookPriceRoubles": 62500,
+    "fleaPriceRoubles": 28515,
+    "handbookPriceRoubles": 24240,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

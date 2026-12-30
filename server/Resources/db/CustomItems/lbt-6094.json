@@ -7,9 +7,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -21,7 +21,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/lbt-6094-aor1.bundle",
         "rcid": ""
@@ -121,11 +121,11 @@
       "en": {
         "name": "LBT-6094 AOR1",
         "shortName": "LBT-6094 AOR1",
-        "description": "bin laden "
+        "description": "A London Bridge Trading 6094 plate carrier in AOR1 desert. Cut high and short for naval boat crews and built to last, it is the carrier most modern designs trace back to."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 50400,
+    "handbookPriceRoubles": 42850,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -159,9 +159,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -173,7 +173,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/lbt-6094-aor2.bundle",
         "rcid": ""
@@ -273,11 +273,11 @@
       "en": {
         "name": "LBT-6094 AOR2",
         "shortName": "LBT-6094 AOR2",
-        "description": "bin laden "
+        "description": "A London Bridge Trading 6094 plate carrier in AOR2 woodland. Cut high and short for naval boat crews and built to last, it is the carrier most modern designs trace back to."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 50400,
+    "handbookPriceRoubles": 42850,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -311,9 +311,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -325,7 +325,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/lbt-6094-cadpat-mt.bundle",
         "rcid": ""
@@ -425,16 +425,33 @@
       "en": {
         "name": "LBT-6094 cadpat mt",
         "shortName": "LBT-6094 cadpat mt",
-        "description": "bin laden "
+        "description": "A London Bridge Trading 6094 plate carrier in CADPAT MT multi-terrain. Cut high and short for naval boat crews and built to last, it is the carrier most modern designs trace back to."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 52528,
+    "handbookPriceRoubles": 44660,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
-    "addtoStaticLootContainers": false,
-    "staticLootContainers": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_PMC_BODY",
+        "probability": 1200
+      },
+      {
+        "containerName": "LOOTCONTAINER_DUFFLE_BAG",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_DEAD_SCAV",
+        "probability": 300
+      }
+    ],
     "addtoSecureFilters": false,
     "addtoTraders": false,
     "traders": {
@@ -463,9 +480,9 @@
       "Weight": 0.75,
       "Height": 3,
       "Width": 3,
-      "SpeedPenaltyPercent": 0,
-      "MousePenalty": 0,
-      "WeaponErgonomicPenalty": 2,
+      "speedPenaltyPercent": 0,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -2,
       "armorClass": 0,
       "ArmorMaterial": "Aramid",
       "ArmorType": "Light",
@@ -477,7 +494,7 @@
         "y": 0,
         "z": 0
       },
-      "ArmorZone": [],
+      "armorZone": [],
       "Prefab": {
         "path": "platecarriers/lbt-6094-cadpat-tw.bundle",
         "rcid": ""
@@ -577,16 +594,33 @@
       "en": {
         "name": "LBT-6094 CADPAT TW",
         "shortName": "LBT-6094 CADPAT TW",
-        "description": "bin laden "
+        "description": "A London Bridge Trading 6094 plate carrier in CADPAT TW temperate woodland. Cut high and short for naval boat crews and built to last, it is the carrier most modern designs trace back to."
       }
     },
-    "fleaPriceRoubles": 55000,
-    "handbookPriceRoubles": 65000,
+    "fleaPriceRoubles": 52528,
+    "handbookPriceRoubles": 44660,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
-    "addtoStaticLootContainers": false,
-    "staticLootContainers": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_PMC_BODY",
+        "probability": 1200
+      },
+      {
+        "containerName": "LOOTCONTAINER_DUFFLE_BAG",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 500
+      },
+      {
+        "containerName": "LOOTCONTAINER_DEAD_SCAV",
+        "probability": 300
+      }
+    ],
     "addtoSecureFilters": false,
     "addtoTraders": false,
     "traders": {

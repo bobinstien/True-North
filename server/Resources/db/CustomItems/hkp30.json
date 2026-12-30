@@ -438,8 +438,8 @@
         "description": "Fine (ish) German Engineering. It holds bullet"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 6098,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -566,8 +566,8 @@
         "description": "Perfect for looking at members of the High Table"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 1626,
+    "handbookPriceRoubles": 1380,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -727,8 +727,8 @@
         "description": "Sliiiiiide your way into excommunication"
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 8808,
+    "handbookPriceRoubles": 7490,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -880,8 +880,8 @@
         "description": "15 rounds on tap. You're gonna need more than that."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 3388,
+    "handbookPriceRoubles": 2880,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1004,8 +1004,8 @@
         "description": "The only thing more straight than this sight is the creases in your suit."
       }
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 1490,
+    "handbookPriceRoubles": 1260,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
@@ -1104,8 +1104,8 @@
       "VisibleAmmoRangesString": "1-15",
       "Width": 1
     },
-    "fleaPriceRoubles": 15000,
-    "handbookPriceRoubles": 12500,
+    "fleaPriceRoubles": 6500,
+    "handbookPriceRoubles": 5000,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

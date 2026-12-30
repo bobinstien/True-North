@@ -508,7 +508,7 @@
         "description": "Galil ACE Gas Tube with integrated picatinny rail"
       }
     },
-    "fleaPriceRoubles": 14500,
+    "fleaPriceRoubles": 18480,
     "handbookPriceRoubles": 15500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -991,8 +991,8 @@
         "Description": "A standard peep sight"
       }
     },
-    "fleaPriceRoubles": 5500,
-    "handbookPriceRoubles": 6500,
+    "fleaPriceRoubles": 5600,
+    "handbookPriceRoubles": 4760,
     "addtoBots": false,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,

@@ -70,8 +70,7 @@
                         "value": 280
                     },
                     "target": [
-                        "5a367e5dc4a282000e49738f",
-                        "5df8ce05b11454561e39243b"
+                        "5a367e5dc4a282000e49738f"
                     ],
                     "value": 1,
                     "weight": {
@@ -126,7 +125,7 @@
         "description": "f0dfaf7be147d62553c4369b description",
         "failMessageText": "f0dfaf7be147d62553c4369b failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/64f8b675b997eb4f42755cf9.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -540,7 +539,7 @@
         "description": "ae83b2fe9bd24494519e5024 description",
         "failMessageText": "ae83b2fe9bd24494519e5024 failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5d69483686f77414077d1cca.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -1015,7 +1014,7 @@
         "description": "49a6983768c4838666ebadff description",
         "failMessageText": "49a6983768c4838666ebadff failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/6682a74575d2dfc8330a07de.png",
         "instantComplete": false,
         "isKey": false,
         "location": "any",
@@ -1360,7 +1359,7 @@
         "description": "9f03d1e31691f912736f16bd description",
         "failMessageText": "9f03d1e31691f912736f16bd failMessageText",
         "gameModes": [],
-        "image": "/files/quest/icon/quest_icon.png",
+        "image": "/files/quest/icon/5b4786c586f7744d184ecabd.jpg",
         "instantComplete": false,
         "isKey": false,
         "location": "any",

@@ -1,16 +1,9 @@
 {
   "chances": {
-    "equipment": {
-      "FirstPrimaryWeapon": 100
-    },
     "weaponMods": {
       "mod_pistol_grip": 100,
-      "mod_magazine": 100,
-      "mod_stock": 100,
       "mod_riser": 100,
-      "mod_barrel": 100,
-      "mod_muzzle": 100,
-      "mod_tactical": 100
+      "mod_barrel": 100
     }
   },
   "inventory": {

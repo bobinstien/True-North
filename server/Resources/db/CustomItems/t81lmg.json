@@ -317,7 +317,7 @@
         "description": "A military issue t81 lmg, with the threads on the barrel machined to 5/8x24 ar10 thread pitch"
       }
     },
-    "fleaPriceRoubles": 95000,
+    "fleaPriceRoubles": 121900,
     "handbookPriceRoubles": 97500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -566,7 +566,7 @@
         "description": "it camo"
       }
     },
-    "fleaPriceRoubles": 9900,
+    "fleaPriceRoubles": 13100,
     "handbookPriceRoubles": 10500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -689,7 +689,7 @@
         "Description": "big and hidey"
       }
     },
-    "fleaPriceRoubles": 35000,
+    "fleaPriceRoubles": 44400,
     "handbookPriceRoubles": 35500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -762,7 +762,7 @@
         "Description": "It no work"
       }
     },
-    "fleaPriceRoubles": 15000,
+    "fleaPriceRoubles": 19400,
     "handbookPriceRoubles": 15500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -824,7 +824,7 @@
         "Description": "camo Chopper"
       }
     },
-    "fleaPriceRoubles": 6000,
+    "fleaPriceRoubles": 8100,
     "handbookPriceRoubles": 6500,
     "addtoBots": false,
     "addtoSpecialSlots": false,
@@ -1071,8 +1071,8 @@
         "Description": "The pin fell out, ohnono no."
       }
     },
-    "fleaPriceRoubles": 65000,
-    "handbookPriceRoubles": 52500,
+    "fleaPriceRoubles": 21011,
+    "handbookPriceRoubles": 17000,
     "addtoBots": true,
     "addtoSpecialSlots": false,
     "addtoModSlots": false,
